@@ -1,0 +1,1252 @@
+/* ==========================================================================
+   SLAMET AJI SURYANA - Y2K / 2000s RETRO CYBER PORTAL THEME
+   Inspired by Windows XP / Classic 98-2000s Web Portal, Winamp & Geocities
+   ========================================================================== */
+
+:root {
+  --win-bg: #008080;
+  --win-desktop-dark: #004545;
+  --win-surface: #d4d0c8;
+  --win-surface-light: #ece9d8;
+  --win-white: #ffffff;
+  --win-black: #000000;
+  --win-gray-dark: #808080;
+  --win-gray-darker: #404040;
+  --win-blue-start: #0a246a;
+  --win-blue-end: #3a6ea5;
+  --win-xp-blue: #0054e3;
+  --win-xp-blue-light: #2787ff;
+  --win-green-matrix: #00ff66;
+  --win-amber: #ffcc00;
+  --win-hotpink: #ff0099;
+  --win-cyan: #00ffff;
+  --win-red: #cc0000;
+  --win-link: #0000ee;
+  --win-link-visited: #551a8b;
+
+  --font-tahoma: 'Tahoma', 'MS Sans Serif', 'Geneva', sans-serif;
+  --font-verdana: 'Verdana', 'Arial', sans-serif;
+  --font-pixel: 'Courier New', 'Lucida Console', monospace;
+  --font-comic: 'Trebuchet MS', 'Comic Sans MS', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: auto;
+}
+
+body {
+  font-family: var(--font-tahoma);
+  font-size: 12px;
+  line-height: 1.45;
+  color: #000000;
+  background-color: #004d4d;
+  /* Classic 2000s starfield / cyber grid tiled pattern */
+  background-image:
+    radial-gradient(#00ffff 1px, transparent 1px),
+    radial-gradient(#ff00cc 1px, transparent 1px),
+    linear-gradient(to right, rgba(0, 255, 255, 0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 255, 255, 0.07) 1px, transparent 1px);
+  background-size: 60px 60px, 90px 90px, 24px 24px, 24px 24px;
+  background-position: 0 0, 30px 30px, 0 0, 0 0;
+  padding-bottom: 48px;
+  overflow-x: hidden;
+  cursor: default;
+}
+
+/* Custom CRT Scanline subtle overlay (disabled by default for sharp clarity) */
+body.crt-on::after {
+  display: none;
+}
+
+a {
+  color: var(--win-link);
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+a:hover {
+  color: #ff0000;
+  background-color: #ffff00;
+  text-decoration: none;
+}
+
+/* ==========================================================================
+   CLASSIC 3D BEVEL UTILITIES (Windows 98 / 2000 / XP Classic)
+   ========================================================================== */
+.bevel-outset {
+  background-color: var(--win-surface);
+  border-top: 2px solid #ffffff;
+  border-left: 2px solid #ffffff;
+  border-right: 2px solid var(--win-gray-darker);
+  border-bottom: 2px solid var(--win-gray-darker);
+  box-shadow: inset 1px 1px 0 #dfdfdf, inset -1px -1px 0 var(--win-gray-dark);
+}
+
+.bevel-inset {
+  background-color: #ffffff;
+  border-top: 2px solid var(--win-gray-dark);
+  border-left: 2px solid var(--win-gray-dark);
+  border-right: 2px solid #ffffff;
+  border-bottom: 2px solid #ffffff;
+  box-shadow: inset 1px 1px 0 var(--win-gray-darker);
+}
+
+.bevel-panel {
+  background-color: var(--win-surface-light);
+  border-top: 1px solid var(--win-gray-dark);
+  border-left: 1px solid var(--win-gray-dark);
+  border-right: 1px solid #ffffff;
+  border-bottom: 1px solid #ffffff;
+}
+
+.win-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  font-family: var(--font-tahoma);
+  font-size: 11px;
+  font-weight: bold;
+  color: #000;
+  background-color: var(--win-surface);
+  padding: 4px 10px;
+  border-top: 2px solid #ffffff;
+  border-left: 2px solid #ffffff;
+  border-right: 2px solid var(--win-gray-darker);
+  border-bottom: 2px solid var(--win-gray-darker);
+  box-shadow: inset -1px -1px 0 var(--win-gray-dark);
+  text-decoration: none;
+  cursor: pointer;
+  user-select: none;
+}
+
+.win-btn:hover {
+  color: #000;
+  background-color: #e4e0d8;
+}
+
+.win-btn:active,
+.win-btn.active {
+  border-top: 2px solid var(--win-gray-darker);
+  border-left: 2px solid var(--win-gray-darker);
+  border-right: 2px solid #ffffff;
+  border-bottom: 2px solid #ffffff;
+  box-shadow: inset 1px 1px 0 var(--win-gray-dark);
+  background-color: #c8c4bc;
+  transform: translate(1px, 1px);
+}
+
+.win-btn-primary {
+  background: linear-gradient(180deg, #3c8cff 0%, #0054e3 100%);
+  color: #ffffff;
+  border-top: 2px solid #8cbaff;
+  border-left: 2px solid #8cbaff;
+  border-right: 2px solid #002776;
+  border-bottom: 2px solid #002776;
+}
+
+.win-btn-primary:hover {
+  background: linear-gradient(180deg, #5ca0ff 0%, #0066ff 100%);
+  color: #ffff00;
+}
+
+/* ==========================================================================
+   WINDOW COMPONENT
+   ========================================================================== */
+.win-window {
+  background-color: var(--win-surface);
+  border-top: 2px solid #ffffff;
+  border-left: 2px solid #ffffff;
+  border-right: 2px solid #202020;
+  border-bottom: 2px solid #202020;
+  box-shadow: inset 1px 1px 0 #dfdfdf, inset -1px -1px 0 #808080, 4px 4px 0 rgba(0, 0, 0, 0.45);
+  margin-bottom: 14px;
+}
+
+.win-titlebar {
+  background: linear-gradient(90deg, var(--win-blue-start) 0%, var(--win-blue-end) 60%, #5290d9 100%);
+  color: #ffffff;
+  padding: 3px 6px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-weight: bold;
+  font-size: 11px;
+  letter-spacing: 0.2px;
+  user-select: none;
+}
+
+.win-titlebar.xp-green {
+  background: linear-gradient(90deg, #166d1b 0%, #3aa63f 70%, #65c46a 100%);
+}
+
+.win-titlebar.winamp-dark {
+  background: linear-gradient(90deg, #1d1e2a 0%, #3e425c 50%, #1d1e2a 100%);
+  border-bottom: 1px solid #ff9900;
+  color: #00ff66;
+  font-family: var(--font-pixel);
+}
+
+.win-titlebar.hot-magenta {
+  background: linear-gradient(90deg, #8b005d 0%, #d4008f 65%, #ff66cc 100%);
+}
+
+.win-titlebar-left {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.win-titlebar-left i {
+  font-size: 11px;
+  color: #ffcc00;
+}
+
+.win-controls {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  flex-shrink: 0;
+}
+
+.win-ctrl-btn {
+  width: 16px;
+  height: 14px;
+  background-color: var(--win-surface);
+  border-top: 1px solid #ffffff;
+  border-left: 1px solid #ffffff;
+  border-right: 1px solid #202020;
+  border-bottom: 1px solid #202020;
+  color: #000;
+  font-size: 9px;
+  font-weight: bold;
+  line-height: 11px;
+  text-align: center;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.win-ctrl-btn.close-btn:hover {
+  background-color: #cc0000;
+  color: #ffffff;
+}
+
+.win-menubar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 2px 8px;
+  background-color: var(--win-surface-light);
+  border-bottom: 1px solid #808080;
+  font-size: 11px;
+}
+
+.win-menubar span {
+  cursor: pointer;
+}
+
+.win-menubar span:hover {
+  background-color: var(--win-blue-start);
+  color: #fff;
+}
+
+.win-menubar span u {
+  text-decoration: underline;
+}
+
+.win-body {
+  padding: 10px;
+}
+
+/* ==========================================================================
+   MAIN BROWSER / PORTAL CONTAINER (1024x768 Optimized Center Layout)
+   ========================================================================== */
+.y2k-desktop-wrapper {
+  max-width: 1060px;
+  margin: 12px auto 24px auto;
+  padding: 0 10px;
+}
+
+/* Top IE / Netscape Address Bar Shell */
+.ie-toolbar {
+  background-color: var(--win-surface);
+  padding: 4px 8px;
+  border-bottom: 1px solid #808080;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.ie-address-label {
+  font-size: 11px;
+  color: #333;
+  font-weight: bold;
+}
+
+.ie-address-box {
+  flex: 1;
+  min-width: 200px;
+  background: #ffffff;
+  border-top: 2px solid #808080;
+  border-left: 2px solid #808080;
+  border-right: 1px solid #ffffff;
+  border-bottom: 1px solid #ffffff;
+  padding: 2px 6px;
+  font-family: var(--font-tahoma);
+  font-size: 11px;
+  color: #000;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.ie-address-box i {
+  color: #0054e3;
+}
+
+/* Marquee Banner */
+.y2k-marquee-bar {
+  background: #000000;
+  border-top: 2px solid #808080;
+  border-left: 2px solid #808080;
+  border-right: 2px solid #ffffff;
+  border-bottom: 2px solid #ffffff;
+  color: var(--win-green-matrix);
+  font-family: var(--font-pixel);
+  font-size: 12px;
+  font-weight: bold;
+  padding: 4px 8px;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.y2k-marquee-tag {
+  background: #ff0055;
+  color: #ffffff;
+  padding: 1px 6px;
+  font-size: 10px;
+  font-weight: bold;
+  text-transform: uppercase;
+  flex-shrink: 0;
+  animation: blinkText 1s steps(2, start) infinite;
+}
+
+@keyframes blinkText {
+  to { visibility: hidden; }
+}
+
+.blink-slow {
+  animation: blinkText 1.4s steps(2, start) infinite;
+}
+
+/* ==========================================================================
+   HEADER BANNER (2000s CYBER PORTAL HEADER)
+   ========================================================================== */
+.portal-header-banner {
+  background: linear-gradient(135deg, #001133 0%, #003380 45%, #006699 80%, #00cc99 100%);
+  border: 2px inset #ffffff;
+  padding: 16px 20px;
+  color: #ffffff;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+/* Retro grid lines inside header */
+.portal-header-banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(0, 255, 255, 0.15) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 255, 255, 0.15) 1px, transparent 1px);
+  background-size: 20px 20px;
+  pointer-events: none;
+}
+
+.portal-brand {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.portal-logo-box {
+  background: rgba(0, 0, 0, 0.45);
+  border: 2px outset #00ffff;
+  padding: 8px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.portal-logo-box img {
+  height: 36px;
+  width: auto;
+}
+
+.portal-title-group h1 {
+  font-family: 'Impact', 'Arial Black', sans-serif;
+  font-size: 28px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #ffffff;
+  text-shadow: 2px 2px 0 #000000;
+  line-height: 1.1;
+}
+
+.portal-title-group .subtitle-2000 {
+  font-family: var(--font-pixel);
+  font-size: 11px;
+  color: #ffcc00;
+  background: rgba(0, 0, 0, 0.6);
+  padding: 2px 8px;
+  display: inline-block;
+  margin-top: 4px;
+  border: 1px solid #ffcc00;
+}
+
+.portal-header-stats {
+  position: relative;
+  z-index: 1;
+  background: #000000;
+  border: 2px inset #808080;
+  padding: 8px 12px;
+  font-family: var(--font-pixel);
+  color: #00ff66;
+  font-size: 11px;
+  text-align: right;
+}
+
+.lcd-counter {
+  display: inline-block;
+  background: #1a0000;
+  border: 1px solid #550000;
+  color: #ff2222;
+  font-family: var(--font-pixel);
+  font-weight: bold;
+  font-size: 13px;
+  letter-spacing: 3px;
+  padding: 1px 6px;
+  margin-left: 4px;
+}
+
+/* Classic Top Navigation Tabs */
+.portal-nav-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding: 6px 8px;
+  background: var(--win-surface);
+  border-top: 1px solid #ffffff;
+  border-bottom: 2px solid #808080;
+}
+
+/* ==========================================================================
+   3-COLUMN PORTAL TABLE-LIKE GRID
+   ========================================================================== */
+.portal-grid {
+  display: grid;
+  grid-template-columns: 235px 1fr 240px;
+  gap: 12px;
+  margin-top: 12px;
+  align-items: start;
+}
+
+/* ==========================================================================
+   LEFT SIDEBAR: PROFILE, NAVIGATION TREE & WINAMP
+   ========================================================================== */
+.avatar-y2k-box {
+  background: #000000;
+  border: 2px inset #808080;
+  padding: 6px;
+  text-align: center;
+  position: relative;
+}
+
+.avatar-y2k-box img {
+  width: 100%;
+  max-width: 170px;
+  height: auto;
+  border: 2px solid #00ffff;
+  display: block;
+  margin: 0 auto 6px auto;
+}
+
+.online-status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: #002200;
+  border: 1px solid #00ff66;
+  color: #00ff66;
+  font-family: var(--font-pixel);
+  font-size: 10px;
+  padding: 2px 8px;
+}
+
+.online-led {
+  width: 8px;
+  height: 8px;
+  background: #00ff00;
+  border-radius: 50%;
+}
+
+.profile-mini-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 8px;
+  font-size: 11px;
+  background: #ffffff;
+  border: 1px solid #808080;
+}
+
+.profile-mini-table td {
+  padding: 4px 6px;
+  border: 1px solid #d0d0d0;
+}
+
+.profile-mini-table td.label {
+  background: #ece9d8;
+  font-weight: bold;
+  color: #0a246a;
+  width: 38%;
+}
+
+/* Directory Tree Menu */
+.tree-menu {
+  list-style: none;
+  background: #ffffff;
+  border: 2px inset #808080;
+  padding: 6px;
+  font-size: 11px;
+}
+
+.tree-menu li {
+  margin-bottom: 4px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.tree-menu li:last-child {
+  margin-bottom: 0;
+}
+
+.tree-menu a {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: 100%;
+  padding: 3px 5px;
+  color: #000080;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.tree-menu a:hover,
+.tree-menu a.active {
+  background-color: #0a246a;
+  color: #ffff00;
+}
+
+.tree-menu i {
+  color: #cc9900;
+  width: 14px;
+  text-align: center;
+}
+
+/* Winamp Mini Player */
+.winamp-box {
+  background: #191922;
+  border: 2px outset #555770;
+  padding: 8px;
+  color: #00ff66;
+  font-family: var(--font-pixel);
+}
+
+.winamp-screen {
+  background: #000000;
+  border: 2px inset #333;
+  padding: 6px;
+  margin-bottom: 8px;
+}
+
+.winamp-track-title {
+  font-size: 11px;
+  color: #00ff66;
+  white-space: nowrap;
+  overflow: hidden;
+  margin-bottom: 4px;
+}
+
+.winamp-meta-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 10px;
+  color: #ffcc00;
+}
+
+.winamp-eq {
+  display: flex;
+  align-items: flex-end;
+  gap: 2px;
+  height: 18px;
+  margin-top: 6px;
+  padding-top: 2px;
+  border-top: 1px dashed #333;
+}
+
+.eq-bar {
+  flex: 1;
+  background: linear-gradient(180deg, #ff0000 0%, #ffcc00 45%, #00ff00 100%);
+  height: 30%;
+  transition: height 0.15s ease;
+}
+
+.winamp-box.playing .eq-bar {
+  animation: eqBounce 0.45s infinite alternate ease-in-out;
+}
+
+.winamp-box.playing .eq-bar:nth-child(2n) { animation-duration: 0.32s; }
+.winamp-box.playing .eq-bar:nth-child(3n) { animation-duration: 0.55s; }
+.winamp-box.playing .eq-bar:nth-child(4n) { animation-duration: 0.25s; }
+
+@keyframes eqBounce {
+  0% { height: 20%; }
+  100% { height: 100%; }
+}
+
+.winamp-controls {
+  display: flex;
+  gap: 4px;
+  justify-content: space-between;
+}
+
+.winamp-btn {
+  flex: 1;
+  background: #3a3d4d;
+  border: 1px outset #777b94;
+  color: #ffffff;
+  font-size: 10px;
+  padding: 4px 0;
+  cursor: pointer;
+  text-align: center;
+  font-family: var(--font-tahoma);
+  font-weight: bold;
+}
+
+.winamp-btn:hover {
+  background: #50546b;
+  color: #00ff66;
+}
+
+.winamp-btn:active {
+  border-style: inset;
+}
+
+/* ==========================================================================
+   CENTER COLUMN: CONTENT WINDOWS (WELCOME, PROJECTS, RESUME)
+   ========================================================================== */
+.retro-paper-inset {
+  background: #ffffff;
+  border: 2px inset #808080;
+  padding: 12px;
+}
+
+.y2k-heading-banner {
+  background: linear-gradient(90deg, #000066 0%, #0054e3 50%, #ece9d8 100%);
+  color: #ffffff;
+  padding: 4px 10px;
+  font-family: var(--font-verdana);
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  border-left: 4px solid #ffcc00;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.new-gif-badge {
+  background: #ff0000;
+  color: #ffff00;
+  font-family: var(--font-pixel);
+  font-size: 9px;
+  font-weight: bold;
+  padding: 1px 4px;
+  border: 1px solid #ffff00;
+  margin-left: 6px;
+  text-transform: uppercase;
+}
+
+.hot-gif-badge {
+  background: #ff6600;
+  color: #ffffff;
+  font-family: var(--font-pixel);
+  font-size: 9px;
+  font-weight: bold;
+  padding: 1px 4px;
+  border: 1px solid #ffff00;
+}
+
+/* Classic 2000s Table Styling */
+.retro-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+  border: 2px inset #808080;
+  font-size: 11px;
+}
+
+.retro-table th {
+  background: linear-gradient(180deg, #0a246a 0%, #2b579a 100%);
+  color: #ffffff;
+  text-align: left;
+  padding: 6px 8px;
+  border: 1px solid #808080;
+  font-size: 11px;
+}
+
+.retro-table td {
+  padding: 6px 8px;
+  border: 1px solid #c0c0c0;
+  vertical-align: top;
+}
+
+.retro-table tr:nth-child(even) td {
+  background-color: #f4f3ee;
+}
+
+.retro-table tr:hover td {
+  background-color: #ffffcc;
+}
+
+/* Segmented Retro Progress Bar (Windows 98/2000 installer style) */
+.segmented-bar-wrap {
+  background: #000000;
+  border: 2px inset #808080;
+  height: 16px;
+  padding: 2px;
+  display: flex;
+  gap: 2px;
+}
+
+.seg-block {
+  flex: 1;
+  background: #003300;
+  height: 100%;
+}
+
+.seg-block.on {
+  background: #00ff44;
+}
+
+.seg-block.on-amber {
+  background: #ffcc00;
+}
+
+.seg-block.on-cyan {
+  background: #00ffff;
+}
+
+/* Services 2x2 Classic Grid */
+.retro-services-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.retro-service-box {
+  background: #f7f6f0;
+  border: 2px outset #ffffff;
+  padding: 10px;
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.retro-service-icon {
+  width: 44px;
+  height: 44px;
+  background: #000044;
+  border: 2px inset #808080;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  padding: 6px;
+}
+
+.retro-service-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.retro-service-info h4 {
+  font-size: 12px;
+  color: #0a246a;
+  margin-bottom: 3px;
+}
+
+.retro-service-info p {
+  font-size: 11px;
+  color: #333;
+}
+
+/* Portfolio Filter Bar & Cards */
+.retro-filter-bar {
+  background: #ece9d8;
+  border: 1px solid #808080;
+  padding: 6px;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.retro-projects-gallery {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.retro-project-card {
+  background: #ece9d8;
+  border-top: 2px solid #ffffff;
+  border-left: 2px solid #ffffff;
+  border-right: 2px solid #404040;
+  border-bottom: 2px solid #404040;
+  padding: 6px;
+  display: flex;
+  flex-direction: column;
+}
+
+.retro-project-card.hidden {
+  display: none;
+}
+
+.retro-project-screen {
+  height: 135px;
+  background: #000;
+  border: 2px inset #808080;
+  overflow: hidden;
+  position: relative;
+  margin-bottom: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.retro-project-screen img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.retro-screen-placeholder {
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle, #003366 0%, #000c1a 100%);
+  color: #00ffff;
+  font-family: var(--font-pixel);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 10px;
+}
+
+.retro-screen-placeholder i {
+  font-size: 28px;
+  color: #ffcc00;
+  margin-bottom: 6px;
+}
+
+.retro-project-cat {
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  background: #000080;
+  color: #ffff00;
+  border: 1px solid #ffffff;
+  font-family: var(--font-pixel);
+  font-size: 9px;
+  font-weight: bold;
+  padding: 1px 5px;
+}
+
+.retro-project-title {
+  font-size: 12px;
+  font-weight: bold;
+  color: #000080;
+  margin-bottom: 2px;
+}
+
+.retro-project-client {
+  font-size: 10px;
+  font-weight: bold;
+  color: #800000;
+  margin-bottom: 4px;
+}
+
+.retro-project-desc {
+  font-size: 11px;
+  color: #222;
+  flex-grow: 1;
+}
+
+/* ==========================================================================
+   RIGHT SIDEBAR: SHOUTBOX / GUESTBOOK, BADGES, SYSTEM SPECS
+   ========================================================================== */
+.guestbook-messages {
+  background: #ffffff;
+  border: 2px inset #808080;
+  height: 210px;
+  overflow-y: scroll;
+  padding: 6px;
+  font-size: 11px;
+  margin-bottom: 8px;
+}
+
+.gb-entry {
+  border-bottom: 1px dashed #999;
+  padding-bottom: 6px;
+  margin-bottom: 6px;
+}
+
+.gb-entry:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+}
+
+.gb-header {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+  color: #000080;
+  margin-bottom: 2px;
+}
+
+.gb-date {
+  font-size: 9px;
+  color: #666;
+  font-weight: normal;
+}
+
+.gb-text {
+  color: #111;
+  word-wrap: break-word;
+}
+
+.retro-input {
+  width: 100%;
+  background: #ffffff;
+  border: 2px inset #808080;
+  padding: 4px 6px;
+  font-family: var(--font-tahoma);
+  font-size: 11px;
+  color: #000;
+  margin-bottom: 6px;
+}
+
+.retro-input:focus {
+  outline: none;
+  background: #ffffe6;
+}
+
+/* 88x31 Classic Web Badges */
+.badges-88x31-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5px;
+}
+
+.badge-88x31 {
+  height: 31px;
+  border: 2px outset #ffffff;
+  font-family: var(--font-pixel);
+  font-size: 9px;
+  font-weight: bold;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  line-height: 1.05;
+  text-transform: uppercase;
+  user-select: none;
+}
+
+.badge-88x31.b-ie { background: #003399; color: #ffffff; border-color: #6699ff; }
+.badge-88x31.b-html { background: #ff6600; color: #ffff00; border-color: #ffcc99; }
+.badge-88x31.b-winamp { background: #222222; color: #00ff66; border-color: #888888; }
+.badge-88x31.b-php { background: #4f5b93; color: #ffffff; border-color: #99aacc; }
+.badge-88x31.b-js { background: #f0db4f; color: #000000; border-color: #ffffff; }
+.badge-88x31.b-res { background: #006666; color: #00ffff; border-color: #66cccc; }
+
+/* Webring Footer Box */
+.webring-box {
+  background: #000022;
+  border: 2px groove #00ffff;
+  color: #ffffff;
+  padding: 12px;
+  text-align: center;
+  margin-top: 12px;
+  font-family: var(--font-verdana);
+  font-size: 11px;
+}
+
+.webring-title {
+  color: #ffcc00;
+  font-weight: bold;
+  font-size: 12px;
+  margin-bottom: 4px;
+}
+
+.webring-nav {
+  margin-top: 6px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.webring-nav a {
+  color: #00ffff;
+  font-family: var(--font-pixel);
+  font-weight: bold;
+}
+
+/* ==========================================================================
+   WINDOWS XP / 2000 BOTTOM TASKBAR
+   ========================================================================== */
+.win-taskbar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 32px;
+  background: linear-gradient(180deg, #245edb 0%, #1941a5 15%, #1941a5 85%, #122e7a 100%);
+  border-top: 1px solid #5c9aff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4px 0 0;
+  z-index: 9999;
+  user-select: none;
+}
+
+.start-btn {
+  height: 100%;
+  background: linear-gradient(180deg, #3fa945 0%, #2a8a2f 50%, #1c6920 100%);
+  border-top-right-radius: 10px;
+  border-bottom-right-radius: 10px;
+  border: none;
+  border-right: 2px solid #0e3d10;
+  box-shadow: inset 1px 1px 0 #85e089;
+  padding: 0 16px 0 12px;
+  color: #ffffff;
+  font-family: 'Trebuchet MS', sans-serif;
+  font-size: 14px;
+  font-weight: bold;
+  font-style: italic;
+  text-shadow: 1px 1px 0 #000000;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.start-btn:hover {
+  background: linear-gradient(180deg, #4ec055 0%, #319e37 50%, #227a27 100%);
+}
+
+.start-btn i {
+  color: #ffcc00;
+  font-style: normal;
+}
+
+.taskbar-items {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex: 1;
+  padding: 0 8px;
+  overflow-x: auto;
+}
+
+.taskbar-tab {
+  background: linear-gradient(180deg, #3c7fb1 0%, #2a5d8a 100%);
+  border: 1px solid #163859;
+  box-shadow: inset 1px 1px 0 #6aa9db;
+  border-radius: 3px;
+  color: #ffffff;
+  font-size: 11px;
+  padding: 3px 10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.taskbar-tab:hover,
+.taskbar-tab.active {
+  background: linear-gradient(180deg, #1b4282 0%, #132f5e 100%);
+  box-shadow: inset 1px 1px 2px #091830;
+  color: #ffff00;
+}
+
+.taskbar-tray {
+  background: linear-gradient(180deg, #0f8ae8 0%, #0b65b8 100%);
+  border-left: 1px solid #094782;
+  box-shadow: inset 1px 1px 1px #47b0ff;
+  height: 100%;
+  padding: 0 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #ffffff;
+  font-size: 11px;
+}
+
+.tray-icon {
+  color: #00ff66;
+  cursor: pointer;
+}
+
+/* Start Menu Popup */
+.start-menu-popup {
+  position: fixed;
+  bottom: 32px;
+  left: 0;
+  width: 260px;
+  background: var(--win-surface);
+  border-top: 2px solid #ffffff;
+  border-left: 2px solid #ffffff;
+  border-right: 2px solid #202020;
+  border-bottom: 2px solid #202020;
+  box-shadow: 4px -4px 0 rgba(0, 0, 0, 0.5);
+  z-index: 10000;
+  display: none;
+}
+
+.start-menu-popup.open {
+  display: flex;
+}
+
+.start-menu-sidebanner {
+  width: 30px;
+  background: linear-gradient(180deg, #0a246a 0%, #0054e3 100%);
+  color: #ffffff;
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  font-family: 'Arial Black', sans-serif;
+  font-size: 14px;
+  padding: 10px 4px;
+  letter-spacing: 1px;
+}
+
+.start-menu-sidebanner span {
+  color: #ffcc00;
+}
+
+.start-menu-list {
+  flex: 1;
+  list-style: none;
+  padding: 4px;
+}
+
+.start-menu-list li a,
+.start-menu-list li button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 7px 10px;
+  color: #000000;
+  text-decoration: none;
+  font-family: var(--font-tahoma);
+  font-size: 11px;
+  font-weight: bold;
+  background: transparent;
+  border: none;
+  text-align: left;
+  cursor: pointer;
+}
+
+.start-menu-list li a:hover,
+.start-menu-list li button:hover {
+  background: #0a246a;
+  color: #ffffff;
+}
+
+.start-menu-list li.divider {
+  border-top: 1px solid #808080;
+  border-bottom: 1px solid #ffffff;
+  margin: 4px 0;
+}
+
+/* ==========================================================================
+   RESPONSIVE ADAPTATION
+   ========================================================================== */
+@media (max-width: 960px) {
+  .portal-grid {
+    grid-template-columns: 220px 1fr;
+  }
+  .portal-right-col {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+}
+
+@media (max-width: 720px) {
+  .portal-grid {
+    grid-template-columns: 1fr;
+  }
+  .portal-right-col {
+    grid-template-columns: 1fr;
+  }
+  .retro-services-grid,
+  .retro-projects-gallery {
+    grid-template-columns: 1fr;
+  }
+  .portal-header-banner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .portal-header-stats {
+    width: 100%;
+    text-align: left;
+  }
+  .taskbar-items {
+    display: none;
+  }
+}

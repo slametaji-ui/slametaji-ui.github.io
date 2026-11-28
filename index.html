@@ -1,542 +1,1340 @@
-﻿<!DOCTYPE html>
-<html lang="en-US">
+<!DOCTYPE html>
+<html lang="id">
 
 <head>
-	<title>
-		Portofolio 
-	</title>
-	<!-- STYLESHEETS -->
-	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-	<meta name="description" content="SlametAji - Portfolio/CV/Resume">
-	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-	<link rel="shortcut icon" type="image/x-icon" href="../assets/images/favicon.png">
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title> Slamet Aji :: Cyber Portfolio Y2K Edition [v2.000] </title>
+	<meta name="description"
+		content="Slamet Aji - Fullstack Web Developer, Multimedia Lead & UI/UX Designer. Retro 2000s Cyber Portal Edition.">
+	<link rel="shortcut icon" type="image/x-icon" href="assets/images/favicon.png">
 
-	<link rel="stylesheet" href="../assets/css/bootstrap.min.css" type="text/css" media="all">
-	<link rel="stylesheet" href="../assets/css/all.min.css" type="text/css" media="all">
-	<link rel="stylesheet" href="../assets/css/simple-line-icons.css" type="text/css" media="all">
-	<link rel="stylesheet" href="../assets/css/slick.css" type="text/css" media="all">
-	<link rel="stylesheet" href="../assets/css/animate.css" type="text/css" media="all">
-	<link rel="stylesheet" href="../assets/css/magnific-popup.css" type="text/css" media="all">
-	<link rel="stylesheet" href="../assets/css/style.css" type="text/css" media="all">
+	<!-- FontAwesome Icons -->
+	<link rel="stylesheet" href="assets/css/all.min.css" type="text/css" media="all">
+	<!-- Custom Y2K 2000s Retro Stylesheet -->
+	<link rel="stylesheet" href="assets/css/y2k.css" type="text/css" media="all">
 </head>
 
-<body class="dark">
+<body>
 
-	<!--Preloader -->
-	<div id="preloader">
-		<div class="outer">
-			<!--Google Chrome -->
-			<div class="infinityChrome">
-				<div></div>
-				<div></div>
-				<div></div>
+	<!-- Audio Element for Winamp Retro Sound -->
+	<audio id="retro-audio" src="assets/sound.m4a" preload="none" loop></audio>
+
+	<div class="y2k-desktop-wrapper" id="top">
+
+		<!-- ================================================================
+		     MAIN BROWSER SHELL (Microsoft Internet Explorer 6.0 / CyberPortal)
+		     ================================================================ -->
+		<div class="win-window">
+			<div class="win-titlebar">
+				<div class="win-titlebar-left">
+					<i class="fas fa-globe"></i>
+					<span> Slamet Aji :: Official Cyber Homepage - Microsoft Internet Explorer </span>
+				</div>
+				<div class="win-controls">
+					<span class="win-ctrl-btn" title="Minimize">_</span>
+					<span class="win-ctrl-btn" title="Maximize">□</span>
+					<span class="win-ctrl-btn close-btn" title="Close">X</span>
+				</div>
 			</div>
 
-			<!--Safari and others -->
-			<div class="infinity">
-				<div>
-					<span></span>
-				</div>
-				<div>
-					<span></span>
-				</div>
-				<div>
-					<span></span>
-				</div>
+			<!-- Classic Menu Bar -->
+			<div class="win-menubar">
+				<span><u>F</u>ile</span>
+				<span><u>E</u>dit</span>
+				<span><u>V</u>iew</span>
+				<span><u>F</u>avorites</span>
+				<span><u>T</u>ools</span>
+				<span><u>H</u>elp</span>
 			</div>
-			<!--Stuff -->
-			<svg xmlns="http://www.w3.org/2000/svg" version="1.1" class="goo-outer">
-				<defs>
-					<filter id="goo">
-						<fegaussianblur in="SourceGraphic" stddeviation="6" result="blur"></fegaussianblur>
-						<fecolormatrix in="blur" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 18 -7" result="goo">
-						</fecolormatrix>
-						<feblend in="SourceGraphic" in2="goo"></feblend>
-					</filter>
-				</defs>
-			</svg>
+
+			<!-- Address Bar -->
+			<div class="ie-toolbar">
+				<span class="ie-address-label">Address</span>
+				<div class="ie-address-box">
+					<i class="fas fa-file-code"></i>
+					<span id="ie-url-display">http://www.geocities.com/~slametaji_ui/index.htm</span>
+				</div>
+				<a href="#portfolio" class="win-btn"><i class="fas fa-arrow-right" style="color:#008000;"></i> Go</a>
+				<a href="https://github.com/slametaji-ui" target="_blank" rel="noopener" class="win-btn"><i
+						class="fab fa-github"></i> GitHub</a>
+			</div>
+
+			<!-- Portal Header Banner -->
+			<div class="win-body" style="padding-bottom: 6px;">
+				<div class="y2k-marquee-bar">
+					<span class="y2k-marquee-tag">WELCOME!</span>
+					<marquee behavior="scroll" direction="left" scrollamount="5" onmouseover="this.stop();"
+						onmouseout="this.start();">
+						*** SELAMAT DATANG DI CYBER HOMEPAGE SLAMET AJI *** Fullstack Web Developer | Multimedia &amp;
+						Research Lead | UI/UX &amp; Graphic Designer *** Jangan lupa isi Buku Tamu (Guestbook) di
+						sebelah kanan! *** Best viewed in 1024x768 resolution ***
+					</marquee>
+				</div>
+
+				<div class="portal-header-banner">
+					<div class="portal-brand">
+						<div class="portal-logo-box">
+							<img src="assets/images/logo.png" alt="Slamet Aji Logo">
+						</div>
+						<div class="portal-title-group">
+							<h1>SLAMET AJI</h1>
+							<span class="subtitle-2000">&gt;&gt; FULLSTACK DEVELOPER // MULTIMEDIA // UI/UX DESIGNER
+								&lt;&lt;</span>
+						</div>
+					</div>
+
+					<div class="portal-header-stats">
+						<div>STATUS: <span style="color:#ffff00;">ONLINE (AVAILABLE)</span></div>
+						<div style="margin-top:4px;">
+							VISITOR HITS: <span class="lcd-counter" id="hit-counter">031337</span>
+						</div>
+						<div style="margin-top:3px; font-size:10px; color:#00ffff;">
+							Region: Indonesia [ID]
+						</div>
+					</div>
+				</div>
+
+				<!-- Top Quick Navigation Buttons -->
+				<nav class="portal-nav-bar" aria-label="Main Navigation">
+					<a href="#welcome" class="win-btn active"><i class="fas fa-home" style="color:#0054e3;"></i>
+						Home.htm</a>
+					<a href="#about" class="win-btn"><i class="fas fa-user" style="color:#008000;"></i> About_Me.txt</a>
+					<a href="#services" class="win-btn"><i class="fas fa-cogs" style="color:#cc6600;"></i>
+						Services.exe</a>
+					<a href="#portfolio" class="win-btn"><i class="fas fa-folder-open" style="color:#cc9900;"></i>
+						Projects_DB (18)</a>
+					<a href="#experience" class="win-btn"><i class="fas fa-graduation-cap" style="color:#800080;"></i>
+						Career_Log.doc</a>
+				</nav>
+			</div>
+		</div>
+
+		<!-- ================================================================
+		     3-COLUMN 2000s PORTAL GRID
+		     ================================================================ -->
+		<div class="portal-grid">
+
+			<!-- ==================== LEFT COLUMN ==================== -->
+			<aside class="portal-left-col">
+
+				<!-- Window 1: Webmaster ID Card -->
+				<div class="win-window">
+					<div class="win-titlebar">
+						<div class="win-titlebar-left">
+							<i class="fas fa-id-card"></i>
+							<span>Webmaster_ID.exe</span>
+						</div>
+						<div class="win-controls">
+							<span class="win-ctrl-btn">_</span>
+							<span class="win-ctrl-btn">X</span>
+						</div>
+					</div>
+					<div class="win-body">
+						<div class="avatar-y2k-box">
+							<img src="assets/images/foto.png" alt="Slamet Aji">
+							<div class="online-status-badge">
+								<span class="online-led"></span>
+								<span>STATUS: ONLINE</span>
+							</div>
+						</div>
+
+						<table class="profile-mini-table">
+							<tr>
+								<td class="label">Alias</td>
+								<td><strong>Slamet Aji</strong></td>
+							</tr>
+							<tr>
+								<td class="label">Bidang</td>
+								<td>Informatics Engineering</td>
+							</tr>
+							<tr>
+								<td class="label">Role</td>
+								<td>Fullstack &amp; UI/UX</td>
+							</tr>
+							<tr>
+								<td class="label">Divisi</td>
+								<td>Multimedia &amp; Research</td>
+							</tr>
+							<tr>
+								<td class="label">Kontak</td>
+								<td><span style="color:#800000; font-weight:bold;">[Private / Hidden]</span></td>
+							</tr>
+						</table>
+					</div>
+				</div>
+
+				<!-- Window 2: Site Directory Tree -->
+				<div class="win-window">
+					<div class="win-titlebar xp-green">
+						<div class="win-titlebar-left">
+							<i class="fas fa-sitemap"></i>
+							<span>C:\SLAMETAJI\MENU</span>
+						</div>
+						<div class="win-controls">
+							<span class="win-ctrl-btn">_</span>
+						</div>
+					</div>
+					<div class="win-body">
+						<ul class="tree-menu">
+							<li><a href="#welcome"><i class="fas fa-folder-open"></i> [01] Welcome &amp; Intro</a></li>
+							<li><a href="#about"><i class="fas fa-folder"></i> [02] Profil &amp; Skill Matrix</a></li>
+							<li><a href="#services"><i class="fas fa-folder"></i> [03] Layanan &amp; Divisi</a></li>
+							<li><a href="#portfolio"><i class="fas fa-folder"></i> [04] Project Archive <span
+										class="new-gif-badge">HOT!</span></a></li>
+							<li><a href="#experience"><i class="fas fa-folder"></i> [05] Riwayat &amp; Edukasi</a></li>
+							<li><a href="#certifications"><i class="fas fa-certificate"></i> [06] Sertifikasi</a></li>
+						</ul>
+					</div>
+				</div>
+
+				<!-- Window 3: Winamp 2.91 Mini Player -->
+				<div class="win-window">
+					<div class="win-titlebar winamp-dark">
+						<div class="win-titlebar-left">
+							<i class="fas fa-bolt"></i>
+							<span>WINAMP v2.91</span>
+						</div>
+						<div class="win-controls">
+							<span class="win-ctrl-btn">_</span>
+							<span class="win-ctrl-btn">X</span>
+						</div>
+					</div>
+					<div class="win-body" style="padding: 6px; background:#292a38;">
+						<div class="winamp-box" id="winamp-player">
+							<div class="winamp-screen">
+								<div class="winamp-track-title" id="winamp-status-text">
+									01. SlametAji - Cyber_Theme.m4a [READY]
+								</div>
+								<div class="winamp-meta-row">
+									<span>128 kbps</span>
+									<span>44 kHz</span>
+									<span id="winamp-timer">00:00</span>
+								</div>
+								<div class="winamp-eq">
+									<div class="eq-bar"></div>
+									<div class="eq-bar"></div>
+									<div class="eq-bar"></div>
+									<div class="eq-bar"></div>
+									<div class="eq-bar"></div>
+									<div class="eq-bar"></div>
+									<div class="eq-bar"></div>
+									<div class="eq-bar"></div>
+									<div class="eq-bar"></div>
+									<div class="eq-bar"></div>
+									<div class="eq-bar"></div>
+									<div class="eq-bar"></div>
+								</div>
+							</div>
+							<div class="winamp-controls">
+								<button type="button" class="winamp-btn" id="btn-audio-play" title="Play"><i
+										class="fas fa-play"></i> PLAY</button>
+								<button type="button" class="winamp-btn" id="btn-audio-pause" title="Pause"><i
+										class="fas fa-pause"></i> PAUSE</button>
+								<button type="button" class="winamp-btn" id="btn-audio-stop" title="Stop"><i
+										class="fas fa-stop"></i> STOP</button>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<!-- Window 4: Cyber Links / Social Rings -->
+				<div class="win-window">
+					<div class="win-titlebar">
+						<div class="win-titlebar-left">
+							<i class="fas fa-link"></i>
+							<span>Bookmarks.url</span>
+						</div>
+					</div>
+					<div class="win-body">
+						<ul class="tree-menu">
+							<li>
+								<a href="https://github.com/slametaji-ui" target="_blank" rel="noopener">
+									<i class="fab fa-github" style="color:#000;"></i> GitHub @slametaji-ui
+								</a>
+							</li>
+							<li>
+								<a href="https://linkedin.com/in/aji-slametaji" target="_blank" rel="noopener">
+									<i class="fab fa-linkedin" style="color:#0054e3;"></i> LinkedIn Profile
+								</a>
+							</li>
+							<li>
+								<a href="https://instagram.com/s.aji_inst" target="_blank" rel="noopener">
+									<i class="fab fa-instagram" style="color:#d4008f;"></i> Instagram @s.aji_inst
+								</a>
+							</li>
+							<li>
+								<a href="https://twitter.com/aji_site" target="_blank" rel="noopener">
+									<i class="fab fa-twitter" style="color:#0099ff;"></i> Twitter @aji_site
+								</a>
+							</li>
+							<li>
+								<a href="https://pinterest.com/slamet_aji" target="_blank" rel="noopener">
+									<i class="fab fa-pinterest" style="color:#cc0000;"></i> Pinterest Board
+								</a>
+							</li>
+						</ul>
+					</div>
+				</div>
+
+			</aside>
+
+			<!-- ==================== CENTER COLUMN ==================== -->
+			<main class="portal-center-col">
+
+				<!-- SECTION 1: WELCOME & ABOUT ME -->
+				<div class="win-window" id="welcome">
+					<div class="win-titlebar">
+						<div class="win-titlebar-left">
+							<i class="fas fa-terminal"></i>
+							<span>C:\PORTFOLIO\README_ABOUT_ME.TXT - Notepad</span>
+						</div>
+						<div class="win-controls">
+							<span class="win-ctrl-btn">_</span>
+							<span class="win-ctrl-btn">□</span>
+							<span class="win-ctrl-btn close-btn">X</span>
+						</div>
+					</div>
+					<div class="win-body" id="about">
+						<div class="retro-paper-inset">
+							<div class="y2k-heading-banner">
+								<span>:: SELAMAT DATANG DI HOMEPAGE SAYA! ::</span>
+								<span class="hot-gif-badge">EST. 2015</span>
+							</div>
+
+							<p style="margin-bottom: 10px; font-size: 12px;">
+								Halo Netter! Saya <strong>Slamet Aji</strong>, seorang praktisi IT berlatar belakang
+								pendidikan <strong>S1 Teknik Informatika</strong>. Ketertarikan dan perjalanan saya di
+								dunia teknologi informasi dimulai sejak tahun 2015 melalui bidang Teknik Komputer &amp;
+								Jaringan hingga berlanjut ke rekayasa perangkat lunak dan desain kreatif.
+							</p>
+							<p style="margin-bottom: 12px; font-size: 12px;">
+								Saya memiliki pengalaman kerja profesional di bidang IT, Software Development, dan
+								Multimedia. Saya terbiasa melakukan <strong>analisa kebutuhan sistem, perencanaan
+									arsitektur aplikasi, perancangan prototipe UI/UX, hingga produksi aplikasi
+									Fullstack</strong> serta memimpin divisi Multimedia &amp; Riset dalam kolaborasi
+								tim.
+							</p>
+
+							<!-- Skill Matrix Table (Classic 2000s RPG / System Meter Style) -->
+							<div class="y2k-heading-banner" style="margin-top: 14px;">
+								<span>:: SKILL &amp; TECHNOLOGY SYSTEM METER ::</span>
+								<span style="font-size:10px; color:#ffff00;">[DIAGNOSTIC OK]</span>
+							</div>
+
+							<table class="retro-table" style="margin-bottom: 12px;">
+								<thead>
+									<tr>
+										<th style="width:32%;">Bidang Keahlian</th>
+										<th style="width:52%;">System Load Meter</th>
+										<th style="width:16%;">Level</th>
+									</tr>
+								</thead>
+								<tbody>
+									<tr>
+										<td><strong>Graphic &amp; Visual Design</strong></td>
+										<td>
+											<div class="segmented-bar-wrap" data-segments="10" data-filled="10"
+												data-color="on"></div>
+										</td>
+										<td><strong>95% [MAX]</strong></td>
+									</tr>
+									<tr>
+										<td><strong>UI/UX &amp; Prototyping</strong></td>
+										<td>
+											<div class="segmented-bar-wrap" data-segments="10" data-filled="9"
+												data-color="on-cyan"></div>
+										</td>
+										<td><strong>90% [PRO]</strong></td>
+									</tr>
+									<tr>
+										<td><strong>Fullstack Web Dev</strong></td>
+										<td>
+											<div class="segmented-bar-wrap" data-segments="10" data-filled="9"
+												data-color="on-amber"></div>
+										</td>
+										<td><strong>88% [PRO]</strong></td>
+									</tr>
+									<tr>
+										<td><strong>Photography &amp; Video</strong></td>
+										<td>
+											<div class="segmented-bar-wrap" data-segments="10" data-filled="8"
+												data-color="on"></div>
+										</td>
+										<td><strong>80% [ADV]</strong></td>
+									</tr>
+								</tbody>
+							</table>
+
+							<!-- Tech Stack & Professional Skills Table -->
+							<table class="retro-table">
+								<tbody>
+									<tr>
+										<td style="width:28%; background:#ece9d8; font-weight:bold; color:#0a246a;">
+											<i class="fas fa-code"></i> Bahasa &amp; Tech
+										</td>
+										<td>
+											<code>[HTML5]</code> <code>[CSS3]</code> <code>[JavaScript]</code>
+											<code>[PHP]</code> <code>[MySQL]</code> <code>[C++]</code>
+											<code>[Bootstrap]</code>
+											<code>[REST API / Payment Gateway / QR System]</code>
+										</td>
+									</tr>
+									<tr>
+										<td style="background:#ece9d8; font-weight:bold; color:#0a246a;">
+											<i class="fas fa-users-cog"></i> Soft Skills
+										</td>
+										<td>
+											<strong>Data Analysis</strong> &bull; <strong>Data Structures</strong>
+											&bull; <strong>Web Development</strong> &bull; <strong>Problem
+												Solving</strong> &bull; <strong>Teamwork</strong> &bull;
+											<strong>Communication</strong>
+										</td>
+									</tr>
+								</tbody>
+							</table>
+						</div>
+					</div>
+				</div>
+
+				<!-- SECTION 2: SERVICES -->
+				<div class="win-window" id="services">
+					<div class="win-titlebar hot-magenta">
+						<div class="win-titlebar-left">
+							<i class="fas fa-briefcase"></i>
+							<span>Services_Wizard.exe :: Layanan &amp; Solusi</span>
+						</div>
+						<div class="win-controls">
+							<span class="win-ctrl-btn">_</span>
+							<span class="win-ctrl-btn">□</span>
+						</div>
+					</div>
+					<div class="win-body">
+						<div class="retro-services-grid">
+							<div class="retro-service-box">
+								<div class="retro-service-icon">
+									<img src="assets/images/service-2.svg" alt="Fullstack Web Development">
+								</div>
+								<div class="retro-service-info">
+									<h4>1. Fullstack Web Development</h4>
+									<p>Analisa kebutuhan sistem, pengembangan aplikasi web &amp; portal layanan publik,
+										integrasi Payment Gateway, QR Code, uji coba, hingga dokumentasi.</p>
+								</div>
+							</div>
+
+							<div class="retro-service-box">
+								<div class="retro-service-icon">
+									<img src="assets/images/service-1.svg" alt="UI/UX Design">
+								</div>
+								<div class="retro-service-info">
+									<h4>2. UI/UX &amp; Mobile App Design</h4>
+									<p>Perancangan user flow, wireframe, dan high-fidelity interactive prototype
+										aplikasi mobile maupun dashboard web yang intuitif sesuai kebutuhan pengguna.
+									</p>
+								</div>
+							</div>
+
+							<div class="retro-service-box">
+								<div class="retro-service-icon">
+									<img src="assets/images/service-4.svg" alt="Graphic Design">
+								</div>
+								<div class="retro-service-info">
+									<h4>3. Graphic Design &amp; Branding</h4>
+									<p>Desain identitas visual, logo, desain kemasan produk (packaging), poster kampanye
+										publik, dan aset grafis digital maupun cetak.</p>
+								</div>
+							</div>
+
+							<div class="retro-service-box">
+								<div class="retro-service-icon">
+									<img src="assets/images/service-3.svg" alt="Multimedia & Video">
+								</div>
+								<div class="retro-service-info">
+									<h4>4. Multimedia, Video &amp; Photography</h4>
+									<p>Penulisan naskah, pengambilan gambar, video editing, produksi video
+										dokumenter/arsip, podcast kreatif, serta video panduan aplikasi.</p>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<!-- SECTION 3: PORTFOLIO / PROJECT ARCHIVE -->
+				<div class="win-window" id="portfolio">
+					<div class="win-titlebar">
+						<div class="win-titlebar-left">
+							<i class="fas fa-database"></i>
+							<span>Project_Portfolio_Explorer.exe :: [18 Projek Portofolio]</span>
+						</div>
+						<div class="win-controls">
+							<span class="win-ctrl-btn">_</span>
+							<span class="win-ctrl-btn">□</span>
+							<span class="win-ctrl-btn close-btn">X</span>
+						</div>
+					</div>
+					<div class="win-body">
+						<!-- Filter Buttons -->
+						<div class="retro-filter-bar">
+							<span style="font-weight:bold; margin-right:4px;"><i class="fas fa-filter"></i> Filter
+								Kategori:</span>
+							<button type="button" class="win-btn active" data-filter="all">Semua (18)</button>
+							<button type="button" class="win-btn" data-filter="webapp">Sistem &amp; Web App</button>
+							<button type="button" class="win-btn" data-filter="gov">Portal Layanan Publik</button>
+							<button type="button" class="win-btn" data-filter="design">UI/UX &amp; Desain</button>
+							<button type="button" class="win-btn" data-filter="multimedia">Multimedia &amp;
+								Video</button>
+						</div>
+
+						<!-- Featured Visual Showcase Grid -->
+						<div class="retro-projects-gallery" id="projects-gallery">
+
+							<!-- 1. OganLopian -->
+							<article class="retro-project-card" data-category="design webapp">
+								<div class="retro-project-screen">
+									<span class="retro-project-cat">UI/UX &amp; SUPERAPP</span>
+									<img src="assets/images/works/1663222784_126c5bb8f190dc1ab1ed.jpg"
+										alt="OganLopian Smart City">
+								</div>
+								<div class="retro-project-client">Layanan Publik Terpadu</div>
+								<h3 class="retro-project-title">OganLopian - Smart City SuperApp</h3>
+								<p class="retro-project-desc">Desain UI/UX aplikasi layanan publik terpadu (Kesehatan,
+									Laporan Warga, Wisata, CCTV, Pendidikan, Lowongan Kerja).</p>
+							</article>
+
+							<!-- 2. Ariniku Dental Care -->
+							<article class="retro-project-card" data-category="design">
+								<div class="retro-project-screen">
+									<span class="retro-project-cat">MOBILE UI/UX</span>
+									<img src="assets/images/works/1663223640_a3a036a71ed61513c798.jpg"
+										alt="Ariniku Dental Care">
+								</div>
+								<div class="retro-project-client">Healthcare Mobile App</div>
+								<h3 class="retro-project-title">Ariniku - Aplikasi Booking Klinik Gigi</h3>
+								<p class="retro-project-desc">Perancangan antarmuka aplikasi reservasi perawatan gigi,
+									jadwal dokter, konsultasi chat, dan artikel edukasi kesehatan gigi.</p>
+							</article>
+
+							<!-- 3. PSTPanel -->
+							<article class="retro-project-card" data-category="webapp design">
+								<div class="retro-project-screen" style="background:#ffffff;">
+									<span class="retro-project-cat">BRAND &amp; PLATFORM</span>
+									<img src="assets/images/works/1663050754_ae2ac718d6f03fcfb3a4.png"
+										alt="PSTPanel Logo" style="object-fit:contain; padding:14px;">
+								</div>
+								<div class="retro-project-client">Enterprise Platform</div>
+								<h3 class="retro-project-title">PSTPanel - Enterprise Management</h3>
+								<p class="retro-project-desc">Pengembangan sistem panel kontrol dan perancangan
+									identitas visual platform manajemen internal.</p>
+							</article>
+
+							<!-- 4. Juwana Bandeng Presto -->
+							<article class="retro-project-card" data-category="design">
+								<div class="retro-project-screen">
+									<span class="retro-project-cat">PACKAGING DESIGN</span>
+									<img src="assets/images/works/1646748975_356f8428bc115a031b85.jpg"
+										alt="Kemasan Juwana Bandeng Presto">
+								</div>
+								<div class="retro-project-client">F&amp;B Packaging Design</div>
+								<h3 class="retro-project-title">Desain Kemasan Bandeng Duri Lunak</h3>
+								<p class="retro-project-desc">Desain boks kemasan produk kuliner khas Semarang dengan
+									ilustrasi ikon Tugu Muda dan motif batik modern.</p>
+							</article>
+
+							<!-- 5. Sistem Pembayaran SPP Payment Gateway -->
+							<article class="retro-project-card" data-category="webapp">
+								<div class="retro-project-screen">
+									<span class="retro-project-cat">FINTECH / WEB APP</span>
+									<img src="assets/images/works/1661228454_65d2f1a7283290c12df3.jpg"
+										alt="Sistem Pembayaran SPP Payment Gateway">
+								</div>
+								<div class="retro-project-client">Education Finance System</div>
+								<h3 class="retro-project-title">Sistem Pembayaran SPP Payment Gateway</h3>
+								<p class="retro-project-desc">Aplikasi manajemen dan pembayaran tagihan akademik secara
+									online terintegrasi dengan kanal Payment Gateway otomatis.</p>
+							</article>
+
+							<!-- 6. Sistem Inventaris Barang QR Code -->
+							<article class="retro-project-card" data-category="webapp">
+								<div class="retro-project-screen">
+									<span class="retro-project-cat">QR CODE SYSTEM</span>
+									<img src="assets/images/works/1661228626_ec0c1b4fae569c063494.jpg"
+										alt="Sistem Inventaris QR Code">
+								</div>
+								<div class="retro-project-client">Asset Management System</div>
+								<h3 class="retro-project-title">Sistem Inventaris Barang Berbasis QR Code</h3>
+								<p class="retro-project-desc">Aplikasi pelacakan aset, peminjaman, dan audit inventaris
+									barang menggunakan pemindaian label QR Code.</p>
+							</article>
+
+							<!-- 7. SADAPUR -->
+							<article class="retro-project-card" data-category="gov webapp">
+								<div class="retro-project-screen">
+									<span class="retro-project-cat">E-GOV DATA PORTAL</span>
+									<div class="retro-screen-placeholder">
+										<i class="fas fa-chart-pie"></i>
+										<span>SADAPUR.EXE<br>STATISTIK SEKTORAL</span>
+									</div>
+								</div>
+								<div class="retro-project-client">Open Data Portal</div>
+								<h3 class="retro-project-title">SADAPUR - Statistik Sektoral Daerah</h3>
+								<p class="retro-project-desc">Portal Satu Data dan visualisasi statistik sektoral daerah
+									secara terintegrasi.</p>
+							</article>
+
+							<!-- 8. SIJEMPOLPP -->
+							<article class="retro-project-card" data-category="gov webapp">
+								<div class="retro-project-screen">
+									<span class="retro-project-cat">E-GOVERNMENT</span>
+									<div class="retro-screen-placeholder">
+										<i class="fas fa-shield-alt"></i>
+										<span>SIJEMPOLPP<br>SISTEM JABATAN FUNGSIONAL</span>
+									</div>
+								</div>
+								<div class="retro-project-client">E-Government System</div>
+								<h3 class="retro-project-title">SIJEMPOLPP - Sistem Jabatan Fungsional</h3>
+								<p class="retro-project-desc">Sistem Informasi Jabatan Fungsional Polisi Pamong Praja
+									dan portal informasi publik terpadu.</p>
+							</article>
+
+							<!-- 9. SINPATION -->
+							<article class="retro-project-card" data-category="gov webapp">
+								<div class="retro-project-screen">
+									<span class="retro-project-cat">PUBLIC SERVICE</span>
+									<div class="retro-screen-placeholder">
+										<i class="fas fa-file-signature"></i>
+										<span>SINPATION<br>LAYANAN ADMINISTRASI</span>
+									</div>
+								</div>
+								<div class="retro-project-client">Digital Public Service</div>
+								<h3 class="retro-project-title">SINPATION - Pengajuan Surat Online</h3>
+								<p class="retro-project-desc">Sistem Informasi Pengajuan Keterangan Kematian Online
+									untuk mempercepat pelayanan administrasi warga.</p>
+							</article>
+
+							<!-- 10. Video & Podcast Multimedia -->
+							<article class="retro-project-card" data-category="multimedia">
+								<div class="retro-project-screen">
+									<span class="retro-project-cat">MULTIMEDIA PROD</span>
+									<div class="retro-screen-placeholder"
+										style="background:radial-gradient(circle, #4a0033 0%, #14000d 100%);">
+										<i class="fas fa-video"></i>
+										<span>BROADCAST &amp; DOCS<br>VIDEO PRODUCTION</span>
+									</div>
+								</div>
+								<div class="retro-project-client">Documentary &amp; Creative Hub</div>
+								<h3 class="retro-project-title">Produksi Video Dokumenter, LPJ &amp; Podcast</h3>
+								<p class="retro-project-desc">Produksi Video Arsip RPJMD, Video LPJ Tahunan, serta Video
+									Podcast Ekonomi Kreatif &amp; Inovasi.</p>
+							</article>
+
+						</div>
+
+						<!-- Complete Master Archive Table (All Projects Anonymized Clients) -->
+						<div class="y2k-heading-banner">
+							<span>:: DAFTAR LENGKAP ARSIP PROJEK (MASTER DATABASE) ::</span>
+							<span style="font-size:10px;">18 RECORDS FOUND</span>
+						</div>
+
+						<div style="overflow-x:auto;">
+							<table class="retro-table" id="master-project-table">
+								<thead>
+									<tr>
+										<th style="width:6%;">No</th>
+										<th style="width:52%;">Nama Aplikasi / Website / Projek</th>
+										<th style="width:24%;">Sektor</th>
+										<th style="width:18%;">Kategori</th>
+									</tr>
+								</thead>
+								<tbody>
+									<tr data-category="gov">
+										<td>01</td>
+										<td><strong>Website Portal Resmi Kepolisian Resor</strong></td>
+										<td>Instansi Publik</td>
+										<td>Portal Layanan Publik</td>
+									</tr>
+									<tr data-category="gov">
+										<td>02</td>
+										<td><strong>Website Portal Dinas Kesehatan Daerah</strong></td>
+										<td>Instansi Kesehatan</td>
+										<td>Portal Layanan Publik</td>
+									</tr>
+									<tr data-category="gov">
+										<td>03</td>
+										<td><strong>Website Portal Dinas Pemberdayaan Masyarakat &amp; Desa</strong>
+										</td>
+										<td>Instansi Publik</td>
+										<td>Portal Layanan Publik</td>
+									</tr>
+									<tr data-category="gov">
+										<td>04</td>
+										<td><strong>Website Portal Dinas Pangan &amp; Pertanian</strong></td>
+										<td>Instansi Publik</td>
+										<td>Portal Layanan Publik</td>
+									</tr>
+									<tr data-category="gov">
+										<td>05</td>
+										<td><strong>Website Portal Badan Penanggulangan Bencana Daerah</strong></td>
+										<td>Instansi Publik</td>
+										<td>Portal Layanan Publik</td>
+									</tr>
+									<tr data-category="gov">
+										<td>06</td>
+										<td><strong>Website Portal SATPOL PP &amp; Aplikasi SIJEMPOLPP</strong></td>
+										<td>Instansi Publik</td>
+										<td>E-Gov &amp; Web App</td>
+									</tr>
+									<tr data-category="gov webapp">
+										<td>07</td>
+										<td><strong>SADAPUR (Sistem Statistik Sektoral Daerah)</strong></td>
+										<td>Komunikasi &amp; Informatika</td>
+										<td>Portal Data / E-Gov</td>
+									</tr>
+									<tr data-category="gov webapp">
+										<td>08</td>
+										<td><strong>Sistem Cepat Pelayanan Operasional Terpadu</strong></td>
+										<td>Administrasi Kecamatan</td>
+										<td>Sistem Pelayanan</td>
+									</tr>
+									<tr data-category="gov webapp">
+										<td>09</td>
+										<td><strong>Sistem Informasi Pelayanan Masyarakat Berbasis Digital</strong></td>
+										<td>Administrasi Kecamatan</td>
+										<td>Sistem Pelayanan</td>
+									</tr>
+									<tr data-category="gov webapp">
+										<td>10</td>
+										<td><strong>SINPATION (Sistem Informasi Pengajuan Keterangan Online)</strong>
+										</td>
+										<td>Administrasi Kelurahan</td>
+										<td>Sistem Pelayanan</td>
+									</tr>
+									<tr data-category="webapp">
+										<td>11</td>
+										<td><strong>Sistem Pembayaran SPP Menggunakan Payment Gateway</strong></td>
+										<td>Institusi Pendidikan</td>
+										<td>Fintech / Web App</td>
+									</tr>
+									<tr data-category="webapp">
+										<td>12</td>
+										<td><strong>Sistem Inventaris Barang Menggunakan QR Code</strong></td>
+										<td>Institusi Pendidikan</td>
+										<td>Web Application</td>
+									</tr>
+									<tr data-category="webapp">
+										<td>13</td>
+										<td><strong>Aplikasi Rekomendasi Asisten Rumah Tangga</strong></td>
+										<td>Sektor Swasta</td>
+										<td>Web Application</td>
+									</tr>
+									<tr data-category="webapp">
+										<td>14</td>
+										<td><strong>Website Portal Wisata Green Valley Water Park</strong></td>
+										<td>Pariwisata &amp; Rekreasi</td>
+										<td>Corporate / Tourism</td>
+									</tr>
+									<tr data-category="webapp">
+										<td>15</td>
+										<td><strong>Website Company Profile Perusahaan Teknologi</strong></td>
+										<td>IT &amp; Multimedia</td>
+										<td>Company Profile</td>
+									</tr>
+									<tr data-category="multimedia">
+										<td>16</td>
+										<td><strong>Video Arsip Dokumenter RPJMD</strong></td>
+										<td>Kearsipan &amp; Perpustakaan</td>
+										<td>Multimedia Video</td>
+									</tr>
+									<tr data-category="multimedia">
+										<td>17</td>
+										<td><strong>Video Dokumenter LPJ Pembangunan Daerah</strong></td>
+										<td>Perencanaan &amp; Litbang</td>
+										<td>Multimedia Video</td>
+									</tr>
+									<tr data-category="multimedia">
+										<td>18</td>
+										<td><strong>Video Podcast Ekonomi Kreatif &amp; Inovasi</strong></td>
+										<td>Creative Hub</td>
+										<td>Multimedia Broadcast</td>
+									</tr>
+								</tbody>
+							</table>
+						</div>
+					</div>
+				</div>
+
+				<!-- SECTION 4: EXPERIENCE, EDUCATION & CERTIFICATIONS (ANONYMIZED INSTITUTIONS & COMPANIES) -->
+				<div class="win-window" id="experience">
+					<div class="win-titlebar xp-green">
+						<div class="win-titlebar-left">
+							<i class="fas fa-history"></i>
+							<span>Career_And_Education_Log.doc - WordPad</span>
+						</div>
+						<div class="win-controls">
+							<span class="win-ctrl-btn">_</span>
+							<span class="win-ctrl-btn">□</span>
+						</div>
+					</div>
+					<div class="win-body">
+						<div class="retro-paper-inset">
+							<div class="y2k-heading-banner">
+								<span>:: RIWAYAT PERAN PROFESIONAL (PERUSAHAAN DISEMBUNYIKAN) ::</span>
+								<span>[WORK_HISTORY]</span>
+							</div>
+
+							<table class="retro-table" style="margin-bottom: 14px;">
+								<thead>
+									<tr>
+										<th style="width:22%;">Periode</th>
+										<th style="width:33%;">Peran / Jabatan</th>
+										<th style="width:45%;">Deskripsi Tugas &amp; Tanggung Jawab</th>
+									</tr>
+								</thead>
+								<tbody>
+									<tr>
+										<td><strong>2021 - Sekarang</strong><br><span class="new-gif-badge"
+												style="margin:4px 0 0 0; display:inline-block;">ACTIVE</span></td>
+										<td>
+											<strong>Fullstack Developer &amp; Head of Multimedia and Research
+												Division</strong><br>
+											<small style="color:#666;">[Perusahaan IT &amp; Konsultan Teknologi -
+												Confidential]</small>
+										</td>
+										<td>
+											<ul style="padding-left:15px; margin:0;">
+												<li>Perencanaan aplikasi/situs web bersama tim konsultan produk &amp;
+													desain.</li>
+												<li>Analisa kebutuhan sistem &amp; merancang prototipe UI/UX.</li>
+												<li>Coding / Development aplikasi sesuai rancangan &amp; uji coba (QA).
+												</li>
+												<li>Menyiapkan Manual Book, Video Tutorial &amp; Laporan sebelum rilis
+													produksi.</li>
+											</ul>
+										</td>
+									</tr>
+									<tr>
+										<td><strong>2020 - 2021</strong></td>
+										<td>
+											<strong>Multimedia &amp; Junior Web Developer</strong><br>
+											<small style="color:#666;">[Perusahaan Solusi Digital -
+												Confidential]</small>
+										</td>
+										<td>
+											<ul style="padding-left:15px; margin:0;">
+												<li>Menyiapkan aset multimedia (Desain Grafis, Naskah, Shooting &amp;
+													Video Editing).</li>
+												<li>Merancang prototipe UI/UX dan membangun situs web.</li>
+												<li>Melakukan pengujian aplikasi serta menyusun dokumentasi &amp; video
+													panduan.</li>
+											</ul>
+										</td>
+									</tr>
+									<tr>
+										<td><strong>2017 - 2020</strong></td>
+										<td>
+											<strong>Operator Produksi (Plant Export)</strong><br>
+											<small style="color:#666;">[Perusahaan Manufaktur - Confidential]</small>
+										</td>
+										<td>
+											Menjalankan prosedur perakitan (Assembly &amp; Housing Process) sesuai
+											standar mutu ekspor dan target kerja sama tim.
+										</td>
+									</tr>
+								</tbody>
+							</table>
+
+							<!-- Education & Organization (Schools Hidden) -->
+							<div class="y2k-heading-banner">
+								<span>:: LATAR BELAKANG PENDIDIKAN (INSTITUSI DISEMBUNYIKAN) ::</span>
+								<span>[ACADEMIC]</span>
+							</div>
+
+							<table class="retro-table" style="margin-bottom: 14px;">
+								<thead>
+									<tr>
+										<th style="width:22%;">Tahun</th>
+										<th style="width:40%;">Jenjang Pendidikan</th>
+										<th style="width:38%;">Bidang Studi</th>
+									</tr>
+								</thead>
+								<tbody>
+									<tr>
+										<td><strong>2017 - 2021</strong></td>
+										<td><strong>Sarjana (S1)</strong> <small style="color:#666;">[Perguruan Tinggi -
+												Hidden]</small></td>
+										<td><strong>Teknik Informatika (Informatics Engineering)</strong></td>
+									</tr>
+									<tr>
+										<td><strong>2018 - 2019</strong></td>
+										<td><strong>Organisasi Kemahasiswaan</strong></td>
+										<td>Divisi Komunikasi dan Informatika</td>
+									</tr>
+									<tr>
+										<td><strong>2014 - 2017</strong></td>
+										<td><strong>Sekolah Menengah Kejuruan (SMK)</strong> <small
+												style="color:#666;">[Hidden]</small></td>
+										<td>Teknik Komputer &amp; Jaringan (TKJ)</td>
+									</tr>
+								</tbody>
+							</table>
+
+							<!-- Certifications (ID Numbers Hidden) -->
+							<div class="y2k-heading-banner" id="certifications">
+								<span>:: SERTIFIKASI &amp; KOMPETENSI ::</span>
+								<span>[VERIFIED]</span>
+							</div>
+
+							<table class="retro-table">
+								<thead>
+									<tr>
+										<th>Nama Sertifikasi</th>
+										<th>Bidang</th>
+										<th>Status</th>
+									</tr>
+								</thead>
+								<tbody>
+									<tr>
+										<td><strong>Project Management Associate (PMA)</strong></td>
+										<td>Project Management</td>
+										<td><code>[Certified]</code></td>
+									</tr>
+									<tr>
+										<td><strong>Foresec Certified in Networking Security (FCNS)</strong></td>
+										<td>Network Security</td>
+										<td><code>[Certified - Grade A]</code></td>
+									</tr>
+									<tr>
+										<td><strong>TOEFL English Proficiency</strong></td>
+										<td>Bahasa Inggris</td>
+										<td><code>[Certified]</code></td>
+									</tr>
+								</tbody>
+							</table>
+						</div>
+					</div>
+				</div>
+
+			</main>
+
+			<!-- ==================== RIGHT COLUMN ==================== -->
+			<aside class="portal-right-col">
+
+				<!-- Window 1: Guestbook / Shoutbox (Khas Website 2000an) -->
+				<div class="win-window">
+					<div class="win-titlebar hot-magenta">
+						<div class="win-titlebar-left">
+							<i class="fas fa-comments"></i>
+							<span>ShoutBox_Guestbook.php</span>
+						</div>
+						<div class="win-controls">
+							<span class="win-ctrl-btn">_</span>
+						</div>
+					</div>
+					<div class="win-body">
+						<div style="font-size:10px; color:#333; margin-bottom:6px;">
+							Tinggalkan pesan di buku tamu cyber ini:
+						</div>
+						<div class="guestbook-messages" id="guestbook-list">
+							<div class="gb-entry">
+								<div class="gb-header">
+									<span><i class="fas fa-user-astronaut"></i> Admin_Aji</span>
+									<span class="gb-date">[Pinned]</span>
+								</div>
+								<div class="gb-text">Selamat datang di website portofolio edisi Y2K / 2000-an! Silakan
+									lihat daftar karya &amp; projek di halaman ini. ^_^</div>
+							</div>
+							<div class="gb-entry">
+								<div class="gb-header">
+									<span><i class="fas fa-smile"></i> Raka_Dev</span>
+									<span class="gb-date">Today</span>
+								</div>
+								<div class="gb-text">Gokil desain retro Win98/XP-nya bikin nostalgia jaman warnet!
+									Daftar projeknya juga lengkap banget. Mantap Kang!</div>
+							</div>
+							<div class="gb-entry">
+								<div class="gb-header">
+									<span><i class="fas fa-star"></i> Dinda_UI</span>
+									<span class="gb-date">Yesterday</span>
+								</div>
+								<div class="gb-text">Keren banget mockup OganLopian &amp; Ariniku-nya. Sukses terus mas
+									Aji!</div>
+							</div>
+						</div>
+
+						<form id="guestbook-form">
+							<input type="text" id="gb-name" class="retro-input" placeholder="Nickname kamu..."
+								maxlength="24" required>
+							<input type="text" id="gb-msg" class="retro-input" placeholder="Tulis pesan singkat..."
+								maxlength="140" required>
+							<button type="submit" class="win-btn win-btn-primary" style="width:100%;">
+								<i class="fas fa-pen"></i> Sign Guestbook!
+							</button>
+						</form>
+					</div>
+				</div>
+
+				<!-- Window 2: System Specs & Visitor Poll -->
+				<div class="win-window">
+					<div class="win-titlebar">
+						<div class="win-titlebar-left">
+							<i class="fas fa-microchip"></i>
+							<span>System_Status.ini</span>
+						</div>
+					</div>
+					<div class="win-body">
+						<div class="bevel-inset"
+							style="padding:8px; background:#000; color:#00ff66; font-family:var(--font-pixel); font-size:11px;">
+							<div>&gt; OS: CyberOS 2000 SE</div>
+							<div>&gt; CPU: Pentium III 800MHz</div>
+							<div>&gt; RAM: 256MB SDRAM</div>
+							<div>&gt; GPU: 3dfx Voodoo3</div>
+							<div>&gt; PRIVACY: PROTECTED</div>
+							<div style="color:#ffcc00; margin-top:4px;">&gt; PROJECTS: 18 DEPLOYED</div>
+						</div>
+
+						<!-- Classic 2000s Mini Poll -->
+						<div style="margin-top:10px; border-top:1px solid #808080; padding-top:8px;">
+							<div style="font-weight:bold; color:#0a246a; margin-bottom:6px; font-size:11px;">
+								<i class="fas fa-poll"></i> Polling Pengunjung:
+							</div>
+							<div style="font-size:11px; margin-bottom:6px;">
+								Bagaimana tampilan tema Y2K 2000-an ini?
+							</div>
+							<form id="poll-form" style="font-size:11px;">
+								<label style="display:block; margin-bottom:3px; cursor:pointer;">
+									<input type="radio" name="y2k_poll" value="keren" checked> Keren &amp; Nostalgia
+									Banget!
+								</label>
+								<label style="display:block; margin-bottom:3px; cursor:pointer;">
+									<input type="radio" name="y2k_poll" value="unik"> Unik &amp; Beda dari yang lain
+								</label>
+								<label style="display:block; margin-bottom:6px; cursor:pointer;">
+									<input type="radio" name="y2k_poll" value="klasik"> Klasik Anak Warnet 2000an
+								</label>
+								<button type="submit" class="win-btn" style="width:100%;">Vote Sekarang!</button>
+							</form>
+							<div id="poll-result"
+								style="display:none; margin-top:6px; background:#ffffcc; border:1px solid #cc9900; padding:5px; font-size:10px; color:#663300;">
+								<strong>Terima kasih!</strong> Suara Anda telah tercatat. (94% memilih Keren &amp;
+								Nostalgia!)
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<!-- Window 3: 88x31 Classic Web Badges -->
+				<div class="win-window">
+					<div class="win-titlebar xp-green">
+						<div class="win-titlebar-left">
+							<i class="fas fa-award"></i>
+							<span>88x31_Badges.gif</span>
+						</div>
+					</div>
+					<div class="win-body">
+						<div class="badges-88x31-grid">
+							<div class="badge-88x31 b-ie">
+								<span>BEST VIEWED</span>
+								<span>1024 x 768</span>
+							</div>
+							<div class="badge-88x31 b-html">
+								<span>BUILT WITH</span>
+								<span>HTML &amp; CSS</span>
+							</div>
+							<div class="badge-88x31 b-winamp">
+								<span>WINAMP</span>
+								<span>AUDIO READY</span>
+							</div>
+							<div class="badge-88x31 b-php">
+								<span>FULLSTACK</span>
+								<span>PHP / MYSQL</span>
+							</div>
+							<div class="badge-88x31 b-js">
+								<span>UI / UX</span>
+								<span>PROTOTYPE</span>
+							</div>
+							<div class="badge-88x31 b-res">
+								<span>Y2K COMPLIANT</span>
+								<span>YEAR 2000 OK</span>
+							</div>
+						</div>
+					</div>
+				</div>
+
+			</aside>
+
+		</div>
+
+		<!-- ================================================================
+		     WEBRING & RETRO FOOTER
+		     ================================================================ -->
+		<footer class="webring-box">
+			<div class="webring-title">
+				INDONESIAN WEB DEVELOPER &amp; DESIGNER WEBRING
+			</div>
+			<div>
+				Member #0042: <strong>Slamet Aji</strong> &bull; Fullstack Web Developer, Graphic Designer &amp; UI/UX
+				Designer
+			</div>
+			<div class="webring-nav">
+				<a href="#top">[ &lt;&lt; Prev Site ]</a>
+				<a href="#portfolio">[ Browse Portfolio ]</a>
+				<a href="#top">[ Back to Top ^ ]</a>
+				<a href="#experience">[ Next Site &gt;&gt; ]</a>
+			</div>
+			<div style="margin-top:8px; font-size:10px; color:#88aaaa;">
+				Copyright &copy; 2020 - 2026 Slamet Aji. All Rights Reserved. Powered by Nostalgia Y2K Engine.
+			</div>
+		</footer>
+
+	</div>
+
+	<!-- ================================================================
+	     WINDOWS XP / 2000 START MENU POPUP & BOTTOM TASKBAR
+	     ================================================================ -->
+	<div class="start-menu-popup" id="start-menu">
+		<div class="start-menu-sidebanner">
+			SlametAji <span>2000</span>
+		</div>
+		<ul class="start-menu-list">
+			<li><a href="#welcome"><i class="fas fa-home" style="color:#0054e3;"></i> Home &amp; Intro</a></li>
+			<li><a href="#about"><i class="fas fa-chart-bar" style="color:#008000;"></i> Skill Matrix</a></li>
+			<li><a href="#services"><i class="fas fa-tools" style="color:#cc6600;"></i> Layanan (Services)</a></li>
+			<li><a href="#portfolio"><i class="fas fa-folder-open" style="color:#cc9900;"></i> Project Portfolio
+					(18)</a></li>
+			<li><a href="#experience"><i class="fas fa-briefcase" style="color:#800080;"></i> Riwayat &amp; Edukasi</a>
+			</li>
+			<li><a href="#certifications"><i class="fas fa-certificate" style="color:#cc0000;"></i> Sertifikasi</a></li>
+		</ul>
+	</div>
+
+	<div class="win-taskbar">
+		<button type="button" class="start-btn" id="start-btn">
+			<i class="fab fa-windows"></i> start
+		</button>
+
+		<div class="taskbar-items">
+			<a href="#welcome" class="taskbar-tab active"><i class="fas fa-globe"></i> CyberPortal - Slamet Aji</a>
+			<a href="#portfolio" class="taskbar-tab"><i class="fas fa-database"></i> Project_Explorer.exe</a>
+			<a href="#experience" class="taskbar-tab"><i class="fas fa-file-word"></i> Career_Log.doc</a>
+		</div>
+
+		<div class="taskbar-tray">
+			<i class="fas fa-volume-up tray-icon" id="tray-audio-btn" title="Play/Pause Winamp Audio"></i>
+			<i class="fas fa-user-secret" style="color:#00ff66;" title="Privacy Mode Active"></i>
+			<span id="taskbar-clock">15:30</span>
 		</div>
 	</div>
 
-	<!-- mobile header -->
-	<header class="mobile-header-1">
-		<div class="container">
-			<!-- menu icon -->
-			<div class="menu-icon d-inline-flex mr-4">
-				<button>
-					<span></span>
-				</button>
-			</div>
-			<!-- logo image -->
-			<div class="site-logo">
-				<a href="index-dark.html">
-					<img src="assets/images/logo.png" alt="slametaji">
-				</a>
-			</div>
-		</div>
-	</header>
+	<!-- ================================================================
+	     Y2K INTERACTIVE SCRIPT
+	     ================================================================ -->
+	<script>
+		(function () {
+			// 1. Render Segmented Retro Progress Bars
+			var bars = document.querySelectorAll('.segmented-bar-wrap');
+			bars.forEach(function (bar) {
+				var total = parseInt(bar.getAttribute('data-segments') || '10', 10);
+				var filled = parseInt(bar.getAttribute('data-filled') || '8', 10);
+				var colorClass = bar.getAttribute('data-color') || 'on';
+				bar.innerHTML = '';
+				for (var i = 0; i < total; i++) {
+					var seg = document.createElement('div');
+					seg.className = 'seg-block' + (i < filled ? ' ' + colorClass : '');
+					bar.appendChild(seg);
+				}
+			});
 
-	<!-- desktop header -->
-	<header class="desktop-header-1 d-flex align-items-start flex-column">
-	
-		<!-- logo image -->
-		<div class="site-logo">
-			<a href="index-dark.html">
-				<img src="assets/images/logo.png" alt="slametaji">
-			</a>
-		</div>
-		
-		<!-- main menu -->
-		<nav>
-			<ul class="vertical-menu scrollspy">
-				<li class="active"><a href="#home"><i class="icon-home"></i>Home</a></li>
-				<li><a href="#about"><i class="icon-user-following"></i>About</a></li>
-				<li><a href="#services"><i class="icon-briefcase"></i>Services</a></li>
-				<li><a href="#experience"><i class="icon-graduation"></i>Experience</a></li>
-				<!-- <li><a href="#works"><i class="icon-layers"></i>Works</a></li> -->
-			</ul>
-		</nav>
-		
-		<!-- site footer -->
-		<div class="footer">
-			<!-- copyright text -->
-			<span class="copyright">©2020-2023 slametaji.</span>
-		</div>
-	
-	</header>
+			// 2. Portfolio Category Filter (Filters both visual cards & master table)
+			var filterBtns = document.querySelectorAll('.retro-filter-bar .win-btn');
+			var projectCards = document.querySelectorAll('.retro-project-card');
+			var tableRows = document.querySelectorAll('#master-project-table tbody tr');
 
+			filterBtns.forEach(function (btn) {
+				btn.addEventListener('click', function () {
+					filterBtns.forEach(function (b) { b.classList.remove('active'); });
+					btn.classList.add('active');
+					var filter = btn.getAttribute('data-filter');
 
-	<!-- main layout -->
-	<main class="content">
+					projectCards.forEach(function (card) {
+						var cats = card.getAttribute('data-category') || '';
+						if (filter === 'all' || cats.indexOf(filter) !== -1) {
+							card.classList.remove('hidden');
+						} else {
+							card.classList.add('hidden');
+						}
+					});
 
-		<!-- section home -->
-		<section id="home" class="home d-flex align-items-center">
-			<div class="container">
-		
-				<!-- intro -->
-				<div class="intro">
-					<!-- avatar image -->
-					<img src="assets/images/foto.png" alt="Slamet Aji" class="mb-4" style="border-radius: 100%; height:150px;width:auto">
-		
-					<!-- info -->
-					<h1 class="mb-2 mt-0">Slamet Aji</h1>
-					<span>I'm a <span class="text-rotating">Fullstack Web Development,Grapich Designer, UI/UX Designer</span></span>
-		
-					<!-- social icons -->
-					<ul class="social-icons light list-inline mb-0 mt-4">
-						<li class="list-inline-item"><a href="https://instagram.com/s.aji_inst"><i class="fab fa-instagram"></i></a></li>
-						<li class="list-inline-item"><a href="https://twitter.com/aji_site"><i class="fab fa-twitter"></i></a></li>
-						<li class="list-inline-item"><a href="https://linkedin.com/in/aji-slametaji"><i class="fab fa-linkedin"></i></a></li>
-						<li class="list-inline-item"><a href="https://pinterest.com/slamet_aji"><i class="fab fa-pinterest-p"></i></a></li>
-						<li class="list-inline-item"><a href="https://github.com/slametaji-ui"><i class="fab fa-github"></i></a></li>
-					</ul>
-		
-					<!-- buttons -->
-					<!-- <div class="mt-4">
-						<a href="#about" class="btn btn-default">Abaout Me</a>
-					</div> -->
-				</div>
-		
-				<!-- scroll down mouse wheel -->
-				<div class="scroll-down">
-					<a href="#about" class="mouse-wrapper">
-						<span>Scroll Down</span>
-						<span class="mouse">
-							<span class="wheel"></span>
-						</span>
-					</a>
-				</div>
-		
-				<!-- parallax layers -->
-				<div class="parallax" data-relative-input="true">
-		
-					<svg width="27" height="29" data-depth="0.3" class="layer p1" xmlns="http://www.w3.org/2000/svg">
-						<path d="M21.15625.60099c4.37954 3.67487 6.46544 9.40612 5.47254 15.03526-.9929 5.62915-4.91339 10.30141-10.2846 12.25672-5.37122 1.9553-11.3776.89631-15.75715-2.77856l2.05692-2.45134c3.50315 2.93948 8.3087 3.78663 12.60572 2.22284 4.297-1.5638 7.43381-5.30209 8.22768-9.80537.79387-4.50328-.8749-9.08872-4.37803-12.02821L21.15625.60099z" fill="#FFD15C" fill-rule="evenodd"></path>
-					</svg>
-		
-					<svg width="26" height="26" data-depth="0.2" class="layer p2" xmlns="http://www.w3.org/2000/svg">
-						<path d="M13 3.3541L2.42705 24.5h21.1459L13 3.3541z" stroke="#FF4C60" stroke-width="3" fill="none" fill-rule="evenodd"></path>
-					</svg>
-		
-					<svg width="30" height="25" data-depth="0.3" class="layer p3" xmlns="http://www.w3.org/2000/svg">
-						<path d="M.1436 8.9282C3.00213 3.97706 8.2841.92763 14.00013.92796c5.71605.00032 10.9981 3.04992 13.85641 8 2.8583 4.95007 2.8584 11.0491-.00014 16.00024l-2.77128-1.6c2.28651-3.96036 2.28631-8.84002.00011-12.8002-2.2862-3.96017-6.5124-6.40017-11.08513-6.4-4.57271.00018-8.79872 2.43984-11.08524 6.4002l-2.77128-1.6z" fill="#44D7B6" fill-rule="evenodd"></path>
-					</svg>
-		
-					<svg width="15" height="23" data-depth="0.6" class="layer p4" xmlns="http://www.w3.org/2000/svg">
-						<rect transform="rotate(30 9.86603 10.13397)" x="7" width="3" height="25" rx="1.5" fill="#FFD15C" fill-rule="evenodd"></rect>
-					</svg>
-		
-					<svg width="15" height="23" data-depth="0.2" class="layer p5" xmlns="http://www.w3.org/2000/svg">
-						<rect transform="rotate(30 9.86603 10.13397)" x="7" width="3" height="25" rx="1.5" fill="#6C6CE5" fill-rule="evenodd"></rect>
-					</svg>
-		
-					<svg width="49" height="17" data-depth="0.5" class="layer p6" xmlns="http://www.w3.org/2000/svg">
-						<g fill="#FF4C60" fill-rule="evenodd">
-							<path d="M.5 16.5c0-5.71709 2.3825-10.99895 6.25-13.8567 3.8675-2.85774 8.6325-2.85774 12.5 0C23.1175 5.50106 25.5 10.78292 25.5 16.5H23c0-4.57303-1.90625-8.79884-5-11.08535-3.09375-2.28652-6.90625-2.28652-10 0C4.90625 7.70116 3 11.92697 3 16.5H.5z"></path>
-							<path d="M23.5 16.5c0-5.71709 2.3825-10.99895 6.25-13.8567 3.8675-2.85774 8.6325-2.85774 12.5 0C46.1175 5.50106 48.5 10.78292 48.5 16.5H46c0-4.57303-1.90625-8.79884-5-11.08535-3.09375-2.28652-6.90625-2.28652-10 0-3.09375 2.28651-5 6.51232-5 11.08535h-2.5z"></path>
-						</g>
-					</svg>
-		
-					<svg width="26" height="26" data-depth="0.4" class="layer p7" xmlns="http://www.w3.org/2000/svg">
-						<path d="M13 22.6459L2.42705 1.5h21.1459L13 22.6459z" stroke="#FFD15C" stroke-width="3" fill="none" fill-rule="evenodd"></path>
-					</svg>
-		
-					<svg width="19" height="21" data-depth="0.3" class="layer p8" xmlns="http://www.w3.org/2000/svg">
-						<rect transform="rotate(-40 6.25252 10.12626)" x="7" width="3" height="25" rx="1.5" fill="#6C6CE5" fill-rule="evenodd"></rect>
-					</svg>
-		
-					<svg width="30" height="25" data-depth="0.3" data-depth-y="-1.30" class="layer p9" xmlns="http://www.w3.org/2000/svg">
-						<path d="M29.8564 16.0718c-2.85854 4.95114-8.1405 8.00057-13.85654 8.00024-5.71605-.00032-10.9981-3.04992-13.85641-8-2.8583-4.95007-2.8584-11.0491.00014-16.00024l2.77128 1.6c-2.28651 3.96036-2.28631 8.84002-.00011 12.8002 2.2862 3.96017 6.5124 6.40017 11.08513 6.4 4.57271-.00018 8.79872-2.43984 11.08524-6.4002l2.77128 1.6z" fill="#6C6CE5" fill-rule="evenodd"></path>
-					</svg>
-		
-					<svg width="47" height="29" data-depth="0.2" class="layer p10" xmlns="http://www.w3.org/2000/svg">
-						<g fill="#44D7B6" fill-rule="evenodd">
-							<path d="M46.78878 17.19094c-1.95535 5.3723-6.00068 9.52077-10.61234 10.8834-4.61167 1.36265-9.0893-.26708-11.74616-4.27524-2.65686-4.00817-3.08917-9.78636-1.13381-15.15866l2.34923.85505c-1.56407 4.29724-1.2181 8.92018.90705 12.12693 2.12514 3.20674 5.70772 4.5107 9.39692 3.4202 3.68921-1.0905 6.92581-4.40949 8.48988-8.70673l2.34923.85505z"></path>
-							<path d="M25.17585 9.32448c-1.95535 5.3723-6.00068 9.52077-10.61234 10.8834-4.61167 1.36264-9.0893-.26708-11.74616-4.27525C.16049 11.92447-.27182 6.14628 1.68354.77398l2.34923.85505c-1.56407 4.29724-1.2181 8.92018.90705 12.12692 2.12514 3.20675 5.70772 4.5107 9.39692 3.4202 3.68921-1.0905 6.92581-4.40948 8.48988-8.70672l2.34923.85505z"></path>
-						</g>
-					</svg>
-		
-					<svg width="33" height="20" data-depth="0.5" class="layer p11" xmlns="http://www.w3.org/2000/svg">
-						<path d="M32.36774.34317c.99276 5.63023-1.09332 11.3614-5.47227 15.03536-4.37895 3.67396-10.3855 4.73307-15.75693 2.77837C5.76711 16.2022 1.84665 11.53014.8539 5.8999l3.15139-.55567c.7941 4.50356 3.93083 8.24147 8.22772 9.8056 4.29688 1.56413 9.10275.71673 12.60554-2.2227C28.34133 9.98771 30.01045 5.4024 29.21635.89884l3.15139-.55567z" fill="#FFD15C" fill-rule="evenodd"></path>
-					</svg>
-		
-				</div>
-			</div>
-		
-		</section>
+					tableRows.forEach(function (row) {
+						var cats = row.getAttribute('data-category') || '';
+						if (filter === 'all' || cats.indexOf(filter) !== -1) {
+							row.style.display = '';
+						} else {
+							row.style.display = 'none';
+						}
+					});
+				});
+			});
 
-		<!-- section about -->
-		<section id="about">
+			// 3. Winamp Mini Audio Player
+			var audio = document.getElementById('retro-audio');
+			var winampBox = document.getElementById('winamp-player');
+			var statusText = document.getElementById('winamp-status-text');
+			var timerText = document.getElementById('winamp-timer');
+			var btnPlay = document.getElementById('btn-audio-play');
+			var btnPause = document.getElementById('btn-audio-pause');
+			var btnStop = document.getElementById('btn-audio-stop');
+			var trayAudio = document.getElementById('tray-audio-btn');
 
-			<div class="container">
-		
-				<!-- section title -->
-				<h2 class="section-title wow fadeInUp">About Me</h2>
-		
-				<div class="spacer" data-height="60"></div>
-		
-				<div class="row">
-		
-					<div class="col-md-3">
-						<div class="text-center text-md-left">
-							<!-- avatar image -->
-							<img src="assets/images/foto.png" alt="slametaji" style="border-radius: 9%;">
-						</div>
-						<div class="spacer d-md-none d-lg-none" data-height="30"></div>
-					</div>
-		
-					<div class="col-md-9 triangle-left-md triangle-top-sm">
-						<div class="rounded bg-dark shadow-light padding-30">
-							<div class="row">
-								<div class="col-md-6">
-									<!-- about text -->
-									<p>I graduated from Informatics Engineering from Sekolah Tinggi Teknologi Bandung. From a young age I really liked technology, the beginning of my IT journey began in 2015 as a Computer and Network Engineering student during Vocational High School, after that I continued to study Informatics Engineering and also worked at CV. Ramah Teknologi and PT. Pratama Solusi Teknologi as Multimedia and Web Development to date. Being an IT is one way to see the world more openly and observantly through what I discover and what I do.</p>
-									<div class="mt-3">
-										<a href="https://drive.google.com/file/d/1kfRQTrvLKxFim8gzOs0Y3z-F2TK7qBRS/view?usp=sharing" class="btn btn-default" onclick="download('timer')" >Download CV</a>
-									</div>
-									<div class="spacer d-md-none d-lg-none" data-height="30"></div>
-								</div>
-								<div class="col-md-6">
-									<!-- skill item -->
-									<div class="skill-item">
-										<div class="skill-info clearfix">
-											<h4 class="float-left mb-3 mt-0">Development</h4>
-											<span class="float-right">85%</span>
-										</div>
-										<div class="progress">
-											<div class="progress-bar data-background" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="85" data-color="#FFD15C">
-											</div>
-										</div>
-										<div class="spacer" data-height="20"></div>
-									</div>
-		
-									<!-- skill item -->
-									<div class="skill-item">
-										<div class="skill-info clearfix">
-											<h4 class="float-left mb-3 mt-0">UI/UX design</h4>
-											<span class="float-right">90%</span>
-										</div>
-										<div class="progress">
-											<div class="progress-bar data-background" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="95" data-color="#FF4C60">
-											</div>
-										</div>
-										<div class="spacer" data-height="20"></div>
-									</div>
-		
-									<!-- skill item -->
-									<div class="skill-item">
-										<div class="skill-info clearfix">
-											<h4 class="float-left mb-3 mt-0">Grapich Designer</h4>
-											<span class="float-right">95%</span>
-										</div>
-										<div class="progress">
-											<div class="progress-bar data-background" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="95" data-color="#3f9a8b">
-											</div>
-										</div>
-										<div class="spacer" data-height="20"></div>
-									</div>
-		
-									<!-- skill item -->
-									<div class="skill-item">
-										<div class="skill-info clearfix">
-											<h4 class="float-left mb-3 mt-0">Photography</h4>
-											<span class="float-right">75%</span>
-										</div>
-										<div class="progress">
-											<div class="progress-bar data-background" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="70" data-color="#6C6CE5">
-											</div>
-										</div>
-									</div>
-								</div>
-							</div>
-						</div>
-					</div>
-				
-				<!-- row end -->
-		
-				<div class="spacer" data-height="70"></div>
-		
-				<div class="row">
-		
-					<!--<div class="col-md-3 col-sm-6">-->
-						<!-- fact item -->
-					<!--    <div class="fact-item">-->
-					<!--        <span class="icon icon-fire"></span>-->
-					<!--        <div class="details">-->
-					<!--            <h3 class="mb-0 mt-0 number"><em class="count">98</em></h3>-->
-					<!--            <p class="mb-0">Projects completed</p>-->
-					<!--        </div>-->
-					<!--    </div>-->
-					<!--    <div class="spacer d-md-none d-lg-none" data-height="30"></div>-->
-					<!--</div>-->
-		
-					<!--<div class="col-md-3 col-sm-6">-->
-						<!-- fact item -->
-					<!--    <div class="fact-item">-->
-					<!--        <span class="icon icon-cup"></span>-->
-					<!--        <div class="details">-->
-					<!--            <h3 class="mb-0 mt-0 number"><em class="count">2670</em></h3>-->
-					<!--            <p class="mb-0">Cup of coffee</p>-->
-					<!--        </div>-->
-					<!--    </div>-->
-					<!--    <div class="spacer d-md-none d-lg-none" data-height="30"></div>-->
-					<!--</div>-->
-		
-					<!--<div class="col-md-3 col-sm-6">-->
-						<!-- fact item -->
-					<!--    <div class="fact-item">-->
-					<!--        <span class="icon icon-people"></span>-->
-					<!--        <div class="details">-->
-					<!--            <h3 class="mb-0 mt-0 number"><em class="count">120</em></h3>-->
-					<!--            <p class="mb-0">Satisfied clients</p>-->
-					<!--        </div>-->
-					<!--    </div>-->
-					<!--    <div class="spacer d-md-none d-lg-none" data-height="30"></div>-->
-					<!--</div>-->
-		
-					<!--<div class="col-md-3 col-sm-6">-->
-						<!-- fact item -->
-					<!--    <div class="fact-item">-->
-					<!--        <span class="icon icon-badge"></span>-->
-					<!--        <div class="details">-->
-					<!--            <h3 class="mb-0 mt-0 number"><em class="count">3</em></h3>-->
-					<!--            <p class="mb-0">Nominees winner</p>-->
-					<!--        </div>-->
-					<!--    </div>-->
-					<!--</div>-->
-		
-				</div>
-		
-			</div>
-		
-		</section>
+			function formatTime(sec) {
+				var m = Math.floor(sec / 60);
+				var s = Math.floor(sec % 60);
+				return (m < 10 ? '0' + m : m) + ':' + (s < 10 ? '0' + s : s);
+			}
 
-		<!-- section services -->
-		<section id="services">
+			if (audio) {
+				btnPlay.addEventListener('click', function () {
+					audio.play().then(function () {
+						winampBox.classList.add('playing');
+						statusText.textContent = '01. SlametAji - Cyber_Theme.m4a [PLAYING]';
+					}).catch(function () {
+						statusText.textContent = 'Audio Ready (Klik Play lagi)';
+					});
+				});
 
-			<div class="container">
-		
-				<!-- section title -->
-				<h2 class="section-title wow fadeInUp">Services</h2>
-		
-				<div class="spacer" data-height="60"></div>
-		
-				<div class="row">
-		
-					<div class="col-md-3">
-						<!-- service box -->
-						<div class="service-box rounded data-background padding-30 text-center text-light shadow-blue" data-color="#6C6CE5">
-							<img src="assets/images/service-1.svg" alt="UI/UX design">
-							<h3 class="mb-3 mt-0">UI/UX design</h3>
-							<!-- <p class="mb-0">Creating user-centered designs by understanding business requirements, and user feedback. Creating user flows, wireframes, prototypes and mockups. Translating requirements into style guides, design systems, design patterns and attractive user interfaces.</p> -->
-						</div>
-						<div class="spacer d-md-none d-lg-none" data-height="30"></div>
-					</div>
-		
-					<div class="col-md-3">
-						<!-- service box -->
-						<div class="service-box rounded data-background padding-30 text-center text-light shadow-green" data-color="#00cf75">
-							<img src="assets/images/service-4.svg" alt="Grapich Design">
-							<h3 class="mb-3 mt-0">Grapich Design</h3>
-							<!-- <p class="mb-0">Having a unique and relevant logo for your company is essential because a logo creates your brand identity, which you cannot avoid. we design a logo that matches your business niche and is attractive enough to mark its impression on the viewer.</p> -->
-						</div>
-						<div class="spacer d-md-none d-lg-none" data-height="30"></div>
-					</div>
-		
-					<div class="col-md-3">
-						<!-- service box -->
-						<div class="service-box rounded data-background padding-30 text-center shadow-yellow" data-color="#F9D74C">
-							<img src="assets/images/service-2.svg" alt="UI/UX design">
-							<h3 class="mb-3 mt-0">Web Development</h3>
-							<!-- <p class="mb-0">A Web Development is Responsible for the coding, design and layout of a website according to a company's specifications. Web development services are used to design, build, support, and evolve all types of web-based software</p> -->
-						</div>
-						<div class="spacer d-md-none d-lg-none" data-height="30"></div>
-					</div>
-		
-					<div class="col-md-3">
-						<!-- service box -->
-						<div class="service-box rounded data-background padding-30 text-center text-light shadow-pink" data-color="#F97B8B">
-							<img src="assets/images/service-3.svg" alt="UI/UX design">
-							<h3 class="mb-3 mt-0">Photography</h3>
-							<!-- <p class="mb-0">Creativity and technical abilities in photographic equipment and photo manipulation software. To ensure that desired results are obtained, photographers have to communicate effectively with clients regarding expectations to meet standards and deadlines of projects.</p> -->
-						</div>
-					</div>
-		
-				</div>
-		
-			</div>
-		
-		</section>
+				btnPause.addEventListener('click', function () {
+					audio.pause();
+					winampBox.classList.remove('playing');
+					statusText.textContent = '01. SlametAji - Cyber_Theme.m4a [PAUSED]';
+				});
 
-		<!-- section experience -->
-		<section id="experience">
+				btnStop.addEventListener('click', function () {
+					audio.pause();
+					audio.currentTime = 0;
+					winampBox.classList.remove('playing');
+					statusText.textContent = '01. SlametAji - Cyber_Theme.m4a [STOPPED]';
+					timerText.textContent = '00:00';
+				});
 
-			<div class="container">
-		
-				<!-- section title -->
-				<h2 class="section-title wow fadeInUp">Experience</h2>
-		
-				<div class="spacer" data-height="60"></div>
-		
-				<div class="row">
-		
-					<div class="col-md-6">
-		
-						<!-- timeline wrapper -->
-						<div class="timeline edu bg-dark rounded shadow-light padding-30 overflow-hidden">
-		
-							<!-- timeline item -->
-							<div class="timeline-container wow fadeInUp">
-								<div class="content">
-									<span class="time">2018 - 2021</span>
-									<h3 class="title">Sekolah Tinggi Teknologi Bandung</h3>
-									<p>S1 - Informatics Engineering</p>
-								</div>
-							</div>
-		
-							<!-- timeline item -->
-							<!--<div class="timeline-container wow fadeInUp" data-wow-delay="0.2s">-->
-							<!--    <div class="content">-->
-							<!--        <span class="time">2017 - 2018</span>-->
-							<!--        <h3 class="title">Sekolah Tinggi Teknologi Texmaco</h3>-->
-							<!--        <p>D3 - Informatics Engineering</p>-->
-							<!--    </div>-->
-							<!--</div>-->
-		
-							<!-- timeline item -->
-							<div class="timeline-container wow fadeInUp" data-wow-delay="0.4s">
-								<div class="content">
-									<span class="time">2014 - 2017</span>
-									<h3 class="title">SMK Texmaco Pemalang</h3>
-									<p>Teknik Komputer & Jaringan</p>
-								</div>
-							</div>
-		
-							<!-- main line -->
-							<span class="line"></span>
-		
-						</div>
-		
-					</div>
-		
-					<div class="col-md-6">
-		
-						<!-- responsive spacer -->
-						<div class="spacer d-md-none d-lg-none" data-height="30"></div>
-		
-						<!-- timeline wrapper -->
-						<div class="timeline exp bg-dark rounded shadow-light padding-30 overflow-hidden">
-		
-							<!-- timeline item -->
-							<div class="timeline-container wow fadeInUp">
-								<div class="content">
-									<span class="time">2021 - Present</span>
-									<h3 class="title">PT. Pratama Solusi Teknologi</h3>
-									<p>Head of Multimedia and Research Division</p>
-								</div>
-							</div>
-		
-							<!-- timeline item -->
-							<div class="timeline-container wow fadeInUp" data-wow-delay="0.2s">
-								<div class="content">
-									<span class="time">2020 - 2021</span>
-									<h3 class="title">CV. Ramah Teknologi</h3>
-									<p>Multimedia and Web Developer Team Member.</p>
-								</div>
-							</div>
-		
-							<!-- timeline item -->
-							<div class="timeline-container wow fadeInUp" data-wow-delay="0.4s">
-								<div class="content">
-									<span class="time">2017-2020</span>
-									<h3 class="title">PT. Kinenta Indonesia</h3>
-									<p>Operator Production in Plant Export.</p>
-								</div>
-							</div>
-		
-							<!-- main line -->
-							<span class="line"></span>
-		
-						</div>
-		
-					</div>
-		
-				</div>
-		
-			</div>
-		
-		</section>
+				if (trayAudio) {
+					trayAudio.addEventListener('click', function () {
+						if (audio.paused) {
+							btnPlay.click();
+						} else {
+							btnPause.click();
+						}
+					});
+				}
 
-		<div class="spacer" data-height="96"></div>
+				audio.addEventListener('timeupdate', function () {
+					timerText.textContent = formatTime(audio.currentTime || 0);
+				});
+			}
 
-	<!-- Go to top button -->
-	<a href="javascript:" id="return-to-top"><i class="fas fa-arrow-up"></i></a>
+			// 4. Guestbook / Shoutbox Interactive LocalStorage
+			var gbForm = document.getElementById('guestbook-form');
+			var gbList = document.getElementById('guestbook-list');
 
-	<script src="https://code.jquery.com/jquery-3.2.1.slim.min.js"
-		integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN"
-		crossorigin="anonymous"></script>
-	<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js"
-		integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q"
-		crossorigin="anonymous"></script>
-	<script src='https://www.google.com/recaptcha/api.js'></script>
-	<script src="../assets/js/jquery-1.12.3.min.js"></script>
-	<script src="../assets/js/jquery.easing.min.js"></script>
-	<script src="../assets/js/jquery.waypoints.min.js"></script>
-	<script src="../assets/js/jquery.counterup.min.js"></script>
-	<script src="../assets/js/popper.min.js"></script>
-	<script src="../assets/js/bootstrap.min.js"></script>
-	<script src="../assets/js/isotope.pkgd.min.js"></script>
-	<script src="../assets/js/infinite-scroll.min.js"></script>
-	<script src="../assets/js/imagesloaded.pkgd.min.js"></script>
-	<script src="../assets/js/slick.min.js"></script>
-	<script src="../assets/js/contact.js"></script>
-	<script src="../assets/js/validator.js"></script>
-	<script src="../assets/js/wow.min.js"></script>
-	<script src="../assets/js/morphext.min.js"></script>
-	<script src="../assets/js/parallax.min.js"></script>
-	<script src="../assets/js/jquery.magnific-popup.min.js"></script>
-	<script src="../assets/js/custom.js"></script>
-	<!-- End plugin js for this page -->
+			function escapeHtml(str) {
+				var div = document.createElement('div');
+				div.appendChild(document.createTextNode(str));
+				return div.innerHTML;
+			}
+
+			function loadGuestbook() {
+				try {
+					var saved = JSON.parse(localStorage.getItem('slametaji_y2k_gb') || '[]');
+					saved.forEach(function (item) {
+						prependGbEntry(item.name, item.msg, item.date);
+					});
+				} catch (e) { }
+			}
+
+			function prependGbEntry(name, msg, dateStr) {
+				var entry = document.createElement('div');
+				entry.className = 'gb-entry';
+				entry.innerHTML =
+					'<div class="gb-header">' +
+					'<span><i class="fas fa-user"></i> ' + escapeHtml(name) + '</span>' +
+					'<span class="gb-date">' + escapeHtml(dateStr) + '</span>' +
+					'</div>' +
+					'<div class="gb-text">' + escapeHtml(msg) + '</div>';
+				gbList.insertBefore(entry, gbList.firstChild);
+			}
+
+			if (gbForm) {
+				loadGuestbook();
+				gbForm.addEventListener('submit', function (e) {
+					e.preventDefault();
+					var nameInput = document.getElementById('gb-name');
+					var msgInput = document.getElementById('gb-msg');
+					var name = nameInput.value.trim();
+					var msg = msgInput.value.trim();
+					if (!name || !msg) return;
+
+					var now = new Date();
+					var dateStr = now.getHours() + ':' + (now.getMinutes() < 10 ? '0' : '') + now.getMinutes();
+					prependGbEntry(name, msg, dateStr);
+
+					try {
+						var saved = JSON.parse(localStorage.getItem('slametaji_y2k_gb') || '[]');
+						saved.push({ name: name, msg: msg, date: dateStr });
+						localStorage.setItem('slametaji_y2k_gb', JSON.stringify(saved.slice(-15)));
+					} catch (err) { }
+
+					msgInput.value = '';
+				});
+			}
+
+			// 5. Visitor Poll Handler
+			var pollForm = document.getElementById('poll-form');
+			var pollResult = document.getElementById('poll-result');
+			if (pollForm) {
+				pollForm.addEventListener('submit', function (e) {
+					e.preventDefault();
+					pollResult.style.display = 'block';
+				});
+			}
+
+			// 6. Start Menu Popup & Taskbar Clock
+			var startBtn = document.getElementById('start-btn');
+			var startMenu = document.getElementById('start-menu');
+
+			if (startBtn && startMenu) {
+				startBtn.addEventListener('click', function (e) {
+					e.stopPropagation();
+					startMenu.classList.toggle('open');
+				});
+				document.addEventListener('click', function () {
+					startMenu.classList.remove('open');
+				});
+			}
+
+			var clockEl = document.getElementById('taskbar-clock');
+			function updateClock() {
+				var d = new Date();
+				var h = d.getHours();
+				var m = d.getMinutes();
+				var ampm = h >= 12 ? 'PM' : 'AM';
+				var h12 = h % 12 || 12;
+				if (clockEl) {
+					clockEl.textContent = h12 + ':' + (m < 10 ? '0' + m : m) + ' ' + ampm;
+				}
+			}
+			updateClock();
+			setInterval(updateClock, 15000);
+
+			// 7. Update IE Address Bar when clicking section links
+			var navAnchors = document.querySelectorAll('a[href^="#"]');
+			var urlDisplay = document.getElementById('ie-url-display');
+			navAnchors.forEach(function (a) {
+				a.addEventListener('click', function () {
+					var hash = a.getAttribute('href').replace('#', '') || 'index';
+					if (urlDisplay) {
+						urlDisplay.textContent = 'http://www.geocities.com/~slametaji_ui/' + hash + '.htm';
+					}
+				});
+			});
+		})();
+	</script>
 </body>
 
 </html>
